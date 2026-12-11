@@ -34,10 +34,9 @@ jobs:
         run: |
           npm install -D sharp @capacitor/assets
           mkdir -p assets
-          node -e "require('sharp')('icon.svg').resize(1024, 1024).png().toFile('assets/icon-only.png')"
-          node -e "require('sharp')('icon.svg').resize(720, 720).extend({top:152,bottom:152,left:152,right:152,background:{r:0,g:0,b:0,alpha:0}}).png().toFile('assets/icon-foreground.png')"
+          node -e "const sharp=require('sharp'); sharp('icon.svg').resize(1024,1024).png().toFile('assets/icon-only.png'); sharp('icon.svg').resize(680,680).extend({top:172,bottom:172,left:172,right:172,background:{r:0,g:0,b:0,alpha:0}}).png().toFile('assets/icon-foreground.png'); sharp({create:{width:1024,height:1024,channels:4,background:'#FAF3E0'}}).png().toFile('assets/icon-background.png');"
           rm -rf android/app/src/main/res/mipmap-*
-          npx capacitor-assets generate --android --iconBackgroundColor '#FAF3E0'
+          npx capacitor-assets generate --android
 
       - name: Sync Capacitor Android platform
         run: npx cap sync android

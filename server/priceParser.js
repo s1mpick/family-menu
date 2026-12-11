@@ -326,8 +326,19 @@ export async function getInitData() {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  updatePrices({ force: true, verbose: true }).catch((e) => {
-    console.error(`Ошибка обновления цен: ${e.message}`);
-    process.exitCode = 1;
-  });
+  if (process.argv.includes('--rebuild-app-data')) {
+    try {
+      const cached = JSON.parse(fs.readFileSync(CACHE_PATH, 'utf8'));
+      const payload = buildAppData(cached.prices);
+      console.log(`app-data.json пересобран: ${payload.recipes.length} рецептов, ${Object.keys(payload.prices).length} цен.`);
+    } catch (e) {
+      console.error(`Ошибка пересборки app-data.json: ${e.message}`);
+      process.exitCode = 1;
+    }
+  } else {
+    updatePrices({ force: true, verbose: true }).catch((e) => {
+      console.error(`Ошибка обновления цен: ${e.message}`);
+      process.exitCode = 1;
+    });
+  }
 }

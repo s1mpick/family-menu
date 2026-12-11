@@ -19,7 +19,21 @@ body{margin:0;min-height:100vh;font-family:ui-rounded,"Nunito","Segoe UI",system
 <body>
 <div id="root"></div>
 <script>
-const {useState,useEffect,useMemo}=React;
+(function(){
+  /* Self-Update: если сохранён обновлённый HTML — рендерим его вместо встроенного */
+  try{
+    if(!window.__otaApplied && !location.search.includes('ota=1')){
+      const bundle=localStorage.getItem('ota_html_bundle');
+      if(bundle && bundle.indexOf('<html')>-1 && bundle.indexOf('ota_html_bundle')>-1){
+        window.__otaApplied=true;
+        document.open();document.write(bundle);document.close();
+        return;
+      }
+    }
+  }catch(e){}
+  const {useState,useEffect,useMemo}=React;
+  const APP_VERSION='1.2.0';
+  const RAW_BASE='https://raw.githubusercontent.com/s1mpick/family-menu/main/public/';
 const h=htm.bind(React.createElement);
 
 /* ============ DATA (заменяется запросами к бэкенду) ============ */
@@ -157,9 +171,32 @@ function Cart({p,menu,setMenu,dataVersion}){const [msg,setMsg]=useState('');cons
  ${lim!=null&&h`<div className="bg-white rounded-3xl p-4"><div className="flex justify-between text-sm font-extrabold"><span>Корзина ${total} ₽</span><span>Бюджет ${lim} ₽</span></div><div className="h-4 rounded-full bg-stone-200 mt-2 overflow-hidden"><div className=${`h-full rounded-full transition-all duration-500 ${over?'bg-red-500':'bg-emerald-500'}`} style=${{width:Math.min(100,total/lim*100)+'%'}}></div></div>${p.days.length<7&&h`<div className="text-xs text-stone-500 mt-1">Недельный бюджет ${p.budget} ₽ пересчитан на ${p.days.length} дн.</div>`}${over?h`<div className="mt-3 flex items-center gap-3"><div className="flex-1 text-sm text-red-600 font-bold">⚠ Превышение на ${total-lim} ₽</div><button onClick=${cheaper} className="px-4 py-2 rounded-2xl bg-[#F27A3F] text-white font-extrabold text-sm active:scale-95">Подешевле</button></div>`:h`<div className="mt-3 text-sm font-bold text-emerald-600">✅ Укладываетесь, остаётся ${lim-total} ₽</div>`}${msg&&h`<div className="text-xs text-stone-500 mt-2">${msg}</div>`}</div>`}
  ${buy.map(x=>row(x,false))}${home.length>0&&h`<div className="text-sm font-bold text-stone-500 pt-2">🏠 Уже есть дома</div>`}${home.map(x=>row(x,true))}</div>`}
 
-function Home({p,menu,setMenu,onEdit,dataVersion}){const [day,setDay]=useState(p.days[0]);const [tab,setTab]=useState('menu');const [rec,setRec]=useState(null);const k=kOf(p);
- const swap=async(ml)=>{const id=await api.swapDish(p,day,ml,menu[day][ml],menu);setMenu({...menu,[day]:{...menu[day],[ml]:id}})};
- return h`<div className="flex flex-col h-full relative"><div className="top p-4 pb-2"><div className="flex items-center justify-between gap-2"><div className="text-xl font-extrabold text-stone-800">Меню семьи</div><button onClick=${onEdit} className="px-3 py-1.5 rounded-full bg-white text-[#C8501A] text-xs font-extrabold whitespace-nowrap">← Изменить параметры</button></div><div className="text-xs text-stone-600">${fmt(portionsOf(p))} порц. · ${STORES.find(s=>s[0]===p.stores[0])[1]}${p.kbju==='yes'?` · цель ${p.goal} ккал`:''}</div></div>
+function Home({p,menu,setMenu,onEdit,dataVersion}){const [day,setDay]=useState(p.days[0]);const [tab,setTab]=useState('menu');const [rec,setRec]=useState(null);const k=kOf(p);const [otaStatus,setOtaStatus]=useState('');
+ const updateApp=async()=>{
+    setOtaStatus('Проверяю...');
+    try{
+      const vr=await fetch(RAW_BASE+'version.json?t='+Date.now(),{cache:'no-store'});
+      if(!vr.ok)throw new Error('HTTP '+vr.status);
+      const v=await vr.json();
+      if(!v.version)throw new Error('Нет версии в ответе');
+      if(v.version===APP_VERSION){setOtaStatus('У вас актуальная версия');return;}
+      setOtaStatus('Загружаю обновление v'+v.version);
+      const t=Date.now();
+      const [hr,ar]=await Promise.all([
+        fetch(RAW_BASE+'index.html?t='+t,{cache:'no-store'}),
+        fetch(RAW_BASE+'app-data.json?t='+t,{cache:'no-store'})
+      ]);
+      if(!hr.ok||!ar.ok)throw new Error('HTTP '+hr.status+'/'+ar.status);
+      const [html,appData]=await Promise.all([hr.text(),ar.json()]);
+      if(html.indexOf('<html')<0||!appData.dishes?.length)throw new Error('Некорректный ответ сервера');
+      localStorage.setItem('ota_html_bundle',html);
+      localStorage.setItem('ota_app_data_bundle',JSON.stringify(appData));
+      setOtaStatus('Готово, перезагружаю…');
+      window.location.reload();
+    }catch(e){setOtaStatus('Не удалось обновиться: '+e.message)}
+  };
+  const swap=async(ml)=>{const id=await api.swapDish(p,day,ml,menu[day][ml],menu);setMenu({...menu,[day]:{...menu[day],[ml]:id}})};
+ return h`<div className="flex flex-col h-full relative"><div className="top p-4 pb-2"><div className="flex items-center justify-between gap-2"><div className="text-xl font-extrabold text-stone-800">Меню семьи</div><div className="flex items-center gap-1"><button onClick=${updateApp} disabled=${!!otaStatus} className="px-2 py-1.5 rounded-full bg-[#F4D58D] text-stone-800 text-[10px] font-extrabold whitespace-nowrap disabled:opacity-60">↻ Обновить приложение · v${APP_VERSION.split('.').slice(0,2).join('.')}</button><button onClick=${onEdit} className="px-2 py-1.5 rounded-full bg-white text-[#C8501A] text-[10px] font-extrabold whitespace-nowrap">← Изменить параметры</button></div></div>${otaStatus&&h`<div className="text-[10px] font-bold text-[#C8501A] mt-1">${otaStatus}</div>`}<div className="text-xs text-stone-600">${fmt(portionsOf(p))} порц. · ${STORES.find(s=>s[0]===p.stores[0])[1]}${p.kbju==='yes'?` · цель ${p.goal} ккал`:''}</div></div>
  <div className="flex-1 overflow-y-auto">${tab==='menu'?h`<div className="p-4 pt-1 space-y-3"><div className="flex gap-2 overflow-x-auto pb-1">${p.days.map(d=>h`<button key=${d} onClick=${()=>setDay(d)} className=${`px-4 py-2 rounded-full font-extrabold ${day===d?'bg-[#F27A3F] text-white':'bg-white text-stone-700'}`}>${d}</button>`)}</div>
  ${p.meals.map(ml=>{const d=byId(menu[day][ml]);return h`<div key=${ml}><div className="text-sm font-extrabold text-stone-600 mb-1">${ml}</div><div className="bg-white rounded-3xl p-3 flex items-center gap-3 shadow-sm"><button onClick=${()=>setRec(d)} className="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#F4D58D] to-[#F9B572] flex items-center justify-center text-4xl shrink-0">${d.e}</button><button onClick=${()=>setRec(d)} className="flex-1 text-left"><div className="font-extrabold leading-tight">${d.n}</div><div className="text-xs text-stone-500 mt-1 flex items-center gap-1"><${Ic} n="clock" s=${12}/>${d.t} мин</div><div className="text-sm font-extrabold text-[#C8501A] mt-1">${dishPrice(d,k)} ₽ / порция</div></button><button onClick=${()=>swap(ml)} aria-label="Заменить" className="w-10 h-10 rounded-full bg-[#FAF3E0] text-[#F27A3F] flex items-center justify-center active:rotate-180 transition"><${Ic} n="refresh"/></button></div></div>`})}</div>`:h`<${Cart} p=${p} menu=${menu} setMenu=${setMenu} dataVersion=${dataVersion}/>`}</div>
  <div className="flex bg-white border-t border-stone-100 p-2 gap-2">${[['menu','Меню','menu'],['cart','Корзина','cart']].map(t=>h`<button key=${t[0]} onClick=${()=>setTab(t[0])} className=${`flex-1 py-2 rounded-2xl flex flex-col items-center text-xs font-extrabold ${tab===t[0]?'bg-[#F27A3F] text-white':'text-stone-500'}`}><${Ic} n=${t[2]}/>${t[1]}</button>`)}</div>
@@ -181,7 +218,7 @@ function App({dataVersion=0}){const st=readSaved();const restored=st?.menu&&Obje
 const applyPrices=(prices)=>{if(!prices)return;for(const [name,v] of Object.entries(prices)){const p=typeof v==='number'?v:(v?.perekrestok??Object.values(v||{})[0]);if(typeof p==='number')DISHES.forEach(x=>x.ing.forEach(i=>{if(i[0]===name)i[3]=p}))}};
 let bumpVersion=()=>{};
 function Root(){const [v,setV]=useState(0);useEffect(()=>{bumpVersion=()=>setV(x=>x+1)},[]);return h`<${App} dataVersion=${v}/>`}
-const CLOUD_URL='https://raw.githubusercontent.com/s1mpick/family-menu/main/public/app-data.json';
+const CLOUD_URL=RAW_BASE+'app-data.json';
 async function refreshPricesFromCloud(){
   const r=await fetch(CLOUD_URL,{cache:'no-store'});
   if(!r.ok)throw new Error('HTTP '+r.status);
@@ -199,20 +236,27 @@ function maybeRefreshPrices(){
   refreshPricesFromCloud().catch(()=>{});
 }
 (async()=>{
-  try{
-    const r=await fetch('./app-data.json');
-    if(!r.ok)throw new Error('HTTP '+r.status);
-    const d=await r.json();
+  let d=null;
+  try{const cached=localStorage.getItem('ota_app_data_bundle');if(cached)d=JSON.parse(cached)}catch(e){}
+  if(!d){
+    try{
+      const r=await fetch('./app-data.json');
+      if(!r.ok)throw new Error('HTTP '+r.status);
+      d=await r.json();
+    }catch(e){/* офлайн-фоллбэк: встроенные блюда */}
+  }
+  if(d){
     const data=d?.data??d;
     if(data.dishes?.length){
       DISHES=data.dishes;
       NEED=Object.fromEntries(DISHES.map(x=>[x.id,x.need||[]]));
       applyPrices(data.prices);
     }else applyPrices(data.prices);
-  }catch(e){/* офлайн-фоллбэк: встроенные блюда */}
+  }
   try{const fp=JSON.parse(localStorage.getItem('freshPrices')||'null');if(fp)applyPrices(fp)}catch(e){}
   ReactDOM.createRoot(document.getElementById('root')).render(h`<${Root}/>`);
   maybeRefreshPrices();
+})();
 })();
 </script>
 </body>

@@ -2,18 +2,14 @@ name: Build Android APK
 
 on:
   push:
-  pull_request:
+    branches: [ main ]
   workflow_dispatch:
 
 permissions:
-  contents: read
-  actions: write
+  contents: write
 
 jobs:
   build:
-    permissions:
-      contents: write
-      actions: write
     runs-on: ubuntu-latest
 
     steps:
@@ -23,7 +19,7 @@ jobs:
       - name: Set up JDK 21
         uses: actions/setup-java@v4
         with:
-          distribution: temurin
+          distribution: 'temurin'
           java-version: '21'
 
       - name: Set up Node.js 22
@@ -32,7 +28,14 @@ jobs:
           node-version: '22'
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install
+
+      - name: Generate Android icons from SVG
+        run: |
+          npm install -D sharp @capacitor/assets
+          mkdir -p assets
+          node -e "require('sharp')('icon.svg').resize(1024, 1024).png().toFile('assets/icon.png')"
+          npx capacitor-assets generate --android
 
       - name: Sync Capacitor Android platform
         run: npx cap sync android
@@ -44,31 +47,18 @@ jobs:
         run: cd android && ./gradlew assembleDebug
 
       - name: Rename APK
-        run: mv android/app/build/outputs/apk/debug/app-debug.apk android/app/build/outputs/apk/debug/family-menu.apk
+        run: mv android/app/build/outputs/apk/debug/app-debug.apk family-menu.apk
 
-      - name: Upload Debug APK
+      - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: family-menu-apk
-          path: android/app/build/outputs/apk/debug/family-menu.apk
-          if-no-files-found: error
+          name: app-debug-apk
+          path: family-menu.apk
 
-      - name: Read app version
-        id: version
-        run: |
-          VERSION=$(node -p "require('./public/version.json').version")
-          NOTES=$(node -p "require('./public/version.json').notes")
-          echo "value=$VERSION" >> "$GITHUB_OUTPUT"
-          echo "notes=$NOTES" >> "$GITHUB_OUTPUT"
-
-      - name: Publish GitHub Release
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+      - name: Publish Release
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v${{ steps.version.outputs.value }}
-          name: v${{ steps.version.outputs.value }}
-          body: ${{ steps.version.outputs.notes }}
-          files: android/app/build/outputs/apk/debug/family-menu.apk
-          fail_on_unmatched_files: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          tag_name: v1.3.2
+          name: Семейное меню v1.3.2
+          files: family-menu.apk

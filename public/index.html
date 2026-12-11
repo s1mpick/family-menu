@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Семейное меню</title>
+<meta name="claude:search" content="Мобильный кликабельный прототип планировщика семейного меню: 10 шагов онбординга, меню на неделю, рецепты с таймерами и список покупок с ценами в рублях. Тёплая кремовая палитра, коралловые акценты. Похоже на приложения для планирования питания и доставки продуктов.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;min-height:100vh;font-family:ui-rounded,"Nunito","Segoe UI",system-ui,sans-serif;background:linear-gradient(160deg,#F9C784,#F4A261 55%,#E76F51);display:flex;justify-content:center;align-items:flex-start;padding:16px}
+.card{width:100%;max-width:430px;height:min(860px,calc(100vh - 32px));background:#FAF3E0;border-radius:32px;overflow:hidden;position:relative;display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(120,50,10,.3)}
+.top{background:linear-gradient(#F4D58D,#FAF3E0)}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const {useState,useEffect,useMemo}=React;
+const h=htm.bind(React.createElement);
+
+/* ============ DATA (заменяется запросами к бэкенду) ============ */
+const STORES=[['pyat','Пятёрочка','🟥',1],['magnit','Магнит','🔴',1.02],['chizhik','Чижик','🐥',.93],['dixy','Дикси','🟧',1.04],['perek','Перекрёсток','🟩',1.12],['lenta','Лента','🔷',1],['auchan','Ашан','🟠',.97],['vkusvill','ВкусВилл','🌿',1.3],['svet','Светофор','🚦',.88],['verny','Верный','✅',.95],['monetka','Монетка','🪙',.98],['okey','Окей','🔵',1.05]];
+const EQUIP=[['Микроволновка','📻'],['Тостер','🍞'],['Блендер','🥤'],['Гриль','🔥'],['Аэрогриль','🌀'],['Плита','🍳'],['Мультиварка','🍲'],['Духовка','♨️']];
+const DIETS=['Без ограничений','Вегетарианское','Веганское','С рыбой','Кето','Больше белка','Порции поменьше','Постное','Средиземноморское','Домашняя кухня'];
+const STYLES=[['Быстро за 20 мин','⚡'],['Одна сковорода','🍳'],['Готовлю впрок','🥡'],['Любимое семьёй','👨‍👩‍👧'],['Домашняя классика','🏠'],['Свежее и лёгкое','🥗'],['Больше клетчатки','🌾'],['Как из доставки','🛵']];
+const STOP=['Говядина','Грибы','Острое','Лук','Кинза','Брокколи','Печень','Рыба','Свинина'];
+const DAYS=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'];
+const MEALS=['Завтрак','Обед','Ужин','Перекусы'];
+const CATS=['Всё','Свежее','Мясо','Холодильник','Бакалея'];
+// ингредиент: [название, кол-во на 1 порцию, ед., цена за это кол-во, ₽ (Пятёрочка)]
+const ING={"Помидоры":["🍅","Свежее"],"Огурцы":["🥒","Свежее"],"Свёкла":["🟣","Свежее"],"Капуста":["🥬","Свежее"],"Картофель":["🥔","Свежее"],"Лук":["🧅","Свежее"],"Морковь":["🥕","Свежее"],"Бананы":["🍌","Свежее"],"Яблоки":["🍎","Свежее"],"Ягоды":["🫐","Свежее"],"Кабачки":["🥒","Свежее"],"Брокколи":["🥦","Свежее"],"Грибы":["🍄","Свежее"],"Перец болгарский":["🫑","Свежее"],"Баклажан":["🍆","Свежее"],"Чеснок":["🧄","Свежее"],"Лимон":["🍋","Свежее"],"Авокадо":["🥑","Свежее"],"Зелень":["🌿","Свежее"],"Салат листовой":["🥗","Свежее"],"Тыква":["🎃","Свежее"],"Горошек зелёный":["🫛","Свежее"],"Редис":["🔴","Свежее"],"Апельсин":["🍊","Свежее"],"Груша":["🍐","Свежее"],"Виноград":["🍇","Свежее"],"Шпинат":["🥬","Свежее"],"Говядина":["🥩","Мясо"],"Куриное филе":["🍗","Мясо"],"Свинина":["🥓","Мясо"],"Фарш":["🍖","Мясо"],"Куриные бёдра":["🍗","Мясо"],"Куриные крылья":["🍗","Мясо"],"Индейка":["🦃","Мясо"],"Стейк":["🥩","Мясо"],"Рыба":["🐟","Мясо"],"Лосось":["🐟","Мясо"],"Тунец консервированный":["🐟","Мясо"],"Креветки":["🍤","Мясо"],"Бекон":["🥓","Мясо"],"Сосиски":["🌭","Мясо"],"Ветчина":["🍖","Мясо"],"Творог":["🧀","Холодильник"],"Яйца":["🥚","Холодильник"],"Сметана":["🥛","Холодильник"],"Молоко":["🥛","Холодильник"],"Сливки":["🥛","Холодильник"],"Йогурт":["🥛","Холодильник"],"Сыр творожный":["🧀","Холодильник"],"Сыр твёрдый":["🧀","Холодильник"],"Пармезан":["🧀","Холодильник"],"Масло сливочное":["🧈","Холодильник"],"Кефир":["🥛","Холодильник"],"Майонез":["🥫","Холодильник"],"Сыр фета":["🧀","Холодильник"],"Мука":["🌾","Бакалея"],"Овсянка":["🥣","Бакалея"],"Гречка":["🌾","Бакалея"],"Макароны":["🍝","Бакалея"],"Рис":["🍚","Бакалея"],"Хлеб":["🍞","Бакалея"],"Хлебцы":["🥖","Бакалея"],"Орехи":["🥜","Бакалея"],"Сухофрукты":["🍇","Бакалея"],"Мёд":["🍯","Бакалея"],"Сахар":["🍬","Бакалея"],"Соль":["🧂","Бакалея"],"Масло растительное":["🫒","Бакалея"],"Специи":["🌶️","Бакалея"],"Паста томатная":["🥫","Бакалея"],"Томаты в собственном соку":["🥫","Бакалея"],"Кукуруза консервированная":["🌽","Бакалея"],"Горошек консервированный":["🫛","Бакалея"],"Кофе":["☕","Бакалея"],"Какао":["🍫","Бакалея"],"Гранола":["🥣","Бакалея"],"Арахисовая паста":["🥜","Бакалея"],"Шоколад":["🍫","Бакалея"],"Печенье":["🍪","Бакалея"],"Разрыхлитель":["✨","Бакалея"],"Лаваш":["🫓","Бакалея"],"Соевый соус":["🍶","Бакалея"],"Корица":["🪵","Бакалея"],"Оливки":["🫒","Бакалея"],"Огурцы солёные":["🥒","Бакалея"],"Нут":["🫘","Бакалея"],"Чечевица":["🫘","Бакалея"],"Уксус":["🧴","Бакалея"],"Перловка":["🌾","Бакалея"]};
+let DISHES=[
+{id:1,meal:'Завтрак',n:'Сырники со сметаной',e:'🥞',t:25,ing:[['Творог',100,'г',38],['Яйца',.5,'шт',9],['Мука',20,'г',2],['Сметана',30,'г',8]],steps:[['Смешайте творог, яйцо и муку до однородной массы.'],['Сформируйте сырники и обваляйте в муке.'],['Жарьте на среднем огне 3 минуты с каждой стороны.',180],['Подавайте со сметаной.']]},
+{id:2,meal:'Завтрак',n:'Овсянка с бананом',e:'🥣',t:10,ing:[['Овсянка',50,'г',6],['Молоко',150,'мл',12],['Бананы',.5,'шт',14]],steps:[['Залейте хлопья молоком.'],['Варите на слабом огне, помешивая.',300],['Добавьте нарезанный банан.']]},
+{id:3,meal:'Завтрак',n:'Омлет с помидорами',e:'🍳',t:15,ing:[['Яйца',2,'шт',36],['Помидоры',60,'г',9],['Молоко',30,'мл',3]],steps:[['Взбейте яйца с молоком.'],['Нарежьте помидоры, выложите на сковороду.'],['Залейте яйцами, готовьте под крышкой.',240]]},
+{id:4,meal:'Обед',n:'Борщ со сметаной',e:'🍲',t:60,ing:[['Свёкла',60,'г',4],['Капуста',80,'г',5],['Говядина',70,'г',45],['Картофель',80,'г',5],['Лук',20,'г',2],['Сметана',20,'г',5]],steps:[['Сварите бульон из говядины.',1800],['Добавьте картофель и капусту, варите.',900],['Обжарьте свёклу с луком, добавьте в суп.'],['Томите 10 минут и подавайте со сметаной.',600]]},
+{id:5,meal:'Обед',n:'Гречка с курицей',e:'🍗',t:30,ing:[['Гречка',60,'г',7],['Куриное филе',120,'г',36],['Лук',20,'г',2]],steps:[['Отварите гречку в двойном объёме воды.',900],['Обжарьте курицу с луком.',600],['Смешайте и подавайте.']]},
+{id:6,meal:'Обед',n:'Паста со сливочными грибами',e:'🍝',t:25,ing:[['Макароны',80,'г',9],['Грибы',80,'г',22],['Сливки',40,'мл',12]],steps:[['Отварите макароны до состояния al dente.',540],['Обжарьте грибы до румяности.',300],['Влейте сливки, смешайте с пастой.']]},
+{id:7,meal:'Ужин',n:'Рыба с овощами в духовке',e:'🐟',t:35,ing:[['Рыба',150,'г',70],['Кабачки',100,'г',8],['Брокколи',80,'г',14]],steps:[['Разогрейте духовку до 200 °C.'],['Выложите рыбу и овощи на противень.'],['Запекайте до готовности.',1500]]},
+{id:8,meal:'Ужин',n:'Плов со свининой',e:'🍛',t:50,ing:[['Рис',70,'г',8],['Свинина',100,'г',40],['Морковь',40,'г',3],['Лук',20,'г',2]],steps:[['Обжарьте мясо с луком и морковью.',600],['Добавьте промытый рис и воду.'],['Томите под крышкой на слабом огне.',1500]]},
+{id:9,meal:'Ужин',n:'Котлеты с пюре',e:'🥔',t:45,ing:[['Фарш',120,'г',42],['Картофель',150,'г',10],['Молоко',30,'мл',3]],steps:[['Сформируйте котлеты из фарша.'],['Жарьте до золотистой корочки.',720],['Сварите картофель, разомните с молоком.',1200]]},
+{id:10,meal:'Перекусы',n:'Йогурт с ягодами',e:'🫐',t:3,ing:[['Йогурт',125,'г',28],['Ягоды',50,'г',25]],steps:[['Выложите йогурт в пиалу и добавьте ягоды.']]},
+{id:11,meal:'Перекусы',n:'Яблоко с орехами',e:'🍎',t:2,ing:[['Яблоки',1,'шт',15],['Орехи',20,'г',18]],steps:[['Нарежьте яблоко дольками и подавайте с орехами.']]},
+{id:12,meal:'Перекусы',n:'Хлебцы с творожным сыром',e:'🥖',t:5,ing:[['Хлебцы',2,'шт',12],['Сыр творожный',30,'г',22]],steps:[['Намажьте сыр на хлебцы.']]},
+{id:13,meal:'Обед',n:'Куриный суп с лапшой',e:'🍜',t:40,ing:[['Куриное филе',80,'г',24],['Макароны',30,'г',3],['Морковь',30,'г',2],['Картофель',60,'г',4]],steps:[['Сварите бульон из курицы.',1200],['Добавьте нарезанные картофель и морковь.',600],['Всыпьте лапшу и варите до готовности.',420]]},
+{id:14,meal:'Ужин',n:'Рагу с курицей и кабачками',e:'🥘',t:40,ing:[['Куриное филе',120,'г',36],['Кабачки',100,'г',8],['Морковь',40,'г',3],['Лук',20,'г',2]],steps:[['Обжарьте курицу с луком и морковью.',600],['Добавьте кабачки и немного воды.'],['Тушите под крышкой.',1200]]},
+{id:15,meal:'Завтрак',n:'Творог с ягодами',e:'🍓',t:5,ing:[['Творог',120,'г',45],['Ягоды',50,'г',25]],steps:[['Выложите творог в миску и добавьте ягоды.']]},
+{id:16,meal:'Перекусы',n:'Банан с творогом',e:'🍌',t:3,ing:[['Бананы',1,'шт',28],['Творог',60,'г',23]],steps:[['Нарежьте банан и смешайте с творогом.']]}];
+
+/* ============ API-СЛОЙ (замените на fetch к реальному бэкенду) ============ */
+// какая техника нужна блюду (достаточно любой из списка; пусто = техника не нужна)
+let NEED={1:['Плита','Духовка','Аэрогриль'],2:['Плита','Микроволновка','Мультиварка'],3:['Плита','Аэрогриль'],4:['Плита','Мультиварка'],5:['Плита','Мультиварка','Аэрогриль'],6:['Плита'],7:['Духовка','Аэрогриль'],8:['Плита','Мультиварка'],9:['Плита','Духовка','Аэрогриль','Гриль'],10:[],11:[],12:[],13:['Плита','Мультиварка'],14:['Плита','Духовка','Мультиварка'],15:[],16:[]};
+const okEq=(d,eq)=>!((NEED[d.id]||[]).length)||(NEED[d.id]||[]).some(x=>eq.includes(x));
+const okStop=(d,stop)=>!d.ing.some(i=>stop.includes(i[0]));
+// фильтр по стоп-листу и технике; если ничего не осталось — мягкий откат (сначала без техники, потом без стоп-листа)
+const pool=(meal,stop,eq=null)=>{const all=DISHES.filter(d=>d.meal===meal);const a=all.filter(d=>okStop(d,stop)&&(!eq||okEq(d,eq)));if(a.length)return a;const b=all.filter(d=>okStop(d,stop));return b.length?b:all};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const basket=(p,menu)=>{const por=portionsOf(p),k=kOf(p),m={};Object.values(menu).forEach(day=>Object.values(day).forEach(id=>byId(id).ing.forEach(([n,q,u,pr])=>{m[n]=m[n]||{n,q:0,u,c:0};m[n].q+=q*por;m[n].c+=pr*por*k})));return Object.values(m)};
+const totalOf=(p,menu)=>Math.round(basket(p,menu).filter(x=>!p.home.includes(x.n)).reduce((s,x)=>s+x.c,0));
+// недельный бюджет пересчитывается пропорционально числу выбранных дней
+const limit=p=>p.budget==null?null:Math.round(p.budget*p.days.length/7);
+const api={
+ async generateMenu(p){const m={};p.days.forEach(d=>m[d]={});
+  p.meals.forEach(ml=>{const pl=shuffle(pool(ml,p.stop,p.equip));
+   // с бюджетом: сортировка по цене со случайным «шумом» (дешёвые — раньше), без бюджета: чистый shuffle
+   const sorted=p.budget==null?pl:pl.map(d=>[d,dishPrice(d,1)*(.8+Math.random()*.4)]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
+   const use={};let prev=null;
+   p.days.forEach(d=>{const c=sorted.map((x,r)=>({x,s:(use[x.id]||0)*(p.budget==null?100:1.2)+r+(x.id===prev&&sorted.length>1?1000:0)})).sort((a,b)=>a.s-b.s)[0].x;use[c.id]=(use[c.id]||0)+1;prev=c.id;m[d][ml]=c.id})});
+  return m},
+ async swapDish(p,day,meal,cur,menu){const pl=pool(meal,p.stop,p.equip);const i=p.days.indexOf(day);const nb=[p.days[i-1],p.days[i+1]].filter(Boolean).map(d=>menu[d][meal]);const use=id=>p.days.filter(d=>menu[d][meal]===id).length;let c=pl.filter(d=>d.id!==cur&&!nb.includes(d.id));if(!c.length)c=pl.filter(d=>d.id!==cur);if(!c.length)return cur;
+  return c.map(d=>[d,use(d.id)*10+(p.budget==null?0:dishPrice(d,1)/100)+Math.random()]).sort((a,b)=>a[1]-b[1])[0][0].id},
+ async cheapen(p,menu){const lim=limit(p);const m=JSON.parse(JSON.stringify(menu));
+  for(let g=0;g<80&&totalOf(p,m)>lim;g++){let best=null,bt=totalOf(p,m);
+   for(const day of p.days)for(const ml of p.meals){const i=p.days.indexOf(day),o=m[day][ml];for(const c of pool(ml,p.stop,p.equip)){if(c.id===o||[p.days[i-1],p.days[i+1]].some(d=>d&&m[d][ml]===c.id))continue;m[day][ml]=c.id;const t=totalOf(p,m)+(p.days.some(d=>d!==day&&m[d][ml]===c.id)?15:0);m[day][ml]=o;if(t<bt){bt=t;best=[day,ml,c.id]}}}
+   if(!best)break;m[best[0]][best[1]]=best[2]}
+  return m}
+};
+const byId=id=>DISHES.find(d=>d.id===id);
+const fmt=n=>Math.round(n*10)/10;
+const portionsOf=p=>p.adults+p.kids*.5;
+const kOf=p=>(STORES.find(s=>s[0]===p.stores[0])||STORES[0])[3];
+const dishPrice=(d,k)=>Math.round(d.ing.reduce((s,i)=>s+i[3],0)*k);
+
+/* ============ UI ============ */
+const PATHS={back:['m12 19-7-7 7-7','M19 12H5'],refresh:['M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8','M21 3v5h-5','M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16','M8 16H3v5'],check:['M20 6 9 17l-5-5'],clock:['M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18','M12 7v5l3 2'],cart:['M8 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2','M19 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2','M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12'],x:['M18 6 6 18','m6 6 12 12'],menu:['M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2','M7 2v20','M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7'],plus:['M5 12h14','M12 5v14'],minus:['M5 12h14'],search:['M11 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16','m21 21-4.3-4.3']};
+const Ic=({n,s=20})=>h`<svg width=${s} height=${s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">${PATHS[n].map((d,i)=>h`<path key=${i} d=${d}/>`)}</svg>`;
+const Tile=({on,f,children,cls=''})=>h`<button onClick=${f} className=${`rounded-3xl p-3 text-sm font-bold border-2 transition active:scale-95 ${on?'bg-[#F27A3F] text-white border-[#F27A3F] shadow-md':'bg-white border-transparent text-stone-700'} ${cls}`}>${children}</button>`;
+const Btn=({f,children,dis})=>h`<button onClick=${f} disabled=${dis} className="w-full rounded-3xl py-4 text-lg font-extrabold text-white bg-[#F27A3F] disabled:opacity-40 active:scale-95 transition shadow-lg">${children}</button>`;
+const Counter=({label,sub,v,set,min=0})=>h`<div className="bg-white rounded-3xl p-4 flex items-center justify-between"><div><div className="font-extrabold text-stone-800">${label}</div><div className="text-xs text-stone-500">${sub}</div></div><div className="flex items-center gap-3"><button onClick=${()=>set(Math.max(min,v-1))} className="w-10 h-10 rounded-full bg-[#FAF3E0] flex items-center justify-center text-[#F27A3F]"><${Ic} n="minus"/></button><span className="w-6 text-center text-xl font-extrabold">${v}</span><button onClick=${()=>set(Math.min(9,v+1))} className="w-10 h-10 rounded-full bg-[#F27A3F] text-white flex items-center justify-center"><${Ic} n="plus"/></button></div></div>`;
+const Search=({v,set,ph})=>h`<div className="flex items-center gap-2 bg-white rounded-3xl px-4 py-3 text-stone-500"><${Ic} n="search" s=${18}/><input value=${v} onChange=${e=>set(e.target.value)} placeholder=${ph} className="flex-1 outline-none bg-transparent text-stone-800"/></div>`;
+
+const DEFAULT_INIT={stores:['pyat'],adults:2,kids:1,budget:7000,meals:['Завтрак','Обед','Ужин'],days:['Пн','Вт','Ср','Чт','Пт'],equip:['Плита','Духовка'],diet:['Домашняя кухня'],style:[],kbju:'no',goal:2000,stop:[],home:[]};
+const STORE_KEY='familyMenu.v1';
+const readSaved=()=>{try{return JSON.parse(localStorage.getItem(STORE_KEY)||'null')}catch(e){return null}};
+const saved=readSaved();
+const INIT={...DEFAULT_INIT,...(saved&&saved.p?saved.p:{})};
+const writeSaved=(p,menu)=>{try{localStorage.setItem(STORE_KEY,JSON.stringify({p,menu}))}catch(e){}};
+const STEPKEYS=['stores','who','budget','meals','days','equip','diet','style','kbju','stop','home'];
+const TITLES=['Где покупаете продукты?','Кто будет есть?','Какой бюджет на продукты?','Какие приёмы пищи?','На какие дни?','Что есть на кухне?','Тип питания','Стиль готовки','Подсчёт калорий','Что не любишь?','Что уже есть дома?'];
+
+function Budget({p,up}){const b=p.budget,por=portionsOf(p);
+ return h`<div className="space-y-3"><div className="grid grid-cols-3 gap-2">${[3000,5000,7000,10000,15000].map(x=>h`<${Tile} key=${x} on=${b===x} f=${()=>up({budget:x})} cls="py-4 text-base">${x.toLocaleString('ru-RU')} ₽<//>`)}<${Tile} on=${b==null} f=${()=>up({budget:null})} cls="py-4 text-xs">Без жёсткого лимита<//></div>
+ ${b!=null&&h`<div className="space-y-3"><div className="bg-white rounded-3xl p-4"><div className="flex items-center justify-between"><button onClick=${()=>up({budget:Math.max(2000,b-500)})} className="px-4 py-2 rounded-2xl bg-[#FAF3E0] font-extrabold text-[#F27A3F]">−500 ₽</button><div className="text-center"><div className="text-3xl font-extrabold text-[#C8501A]">${b.toLocaleString('ru-RU')} ₽</div><div className="text-xs text-stone-500">в неделю</div></div><button onClick=${()=>up({budget:Math.min(30000,b+500)})} className="px-4 py-2 rounded-2xl bg-[#F27A3F] font-extrabold text-white">+500 ₽</button></div><input type="range" min="2000" max="30000" step="500" value=${b} onChange=${e=>up({budget:+e.target.value})} className="w-full mt-4 accent-[#F27A3F]"/></div><div className="rounded-3xl bg-[#F4D58D] p-4 text-center text-sm font-bold">≈ ${Math.round(b/7/por)} ₽ на порцию в день</div></div>`}</div>`}
+
+function Step({i,p,up}){const sk=STEPKEYS[i];
+ const tg=(k,v,one)=>up({[k]:p[k].includes(v)?p[k].filter(x=>x!==v):one?[v]:[...p[k],v]});
+ const [q,setQ]=useState('');const [cat,setCat]=useState('Всё');
+ if(sk==='stores')return h`<div className="grid grid-cols-3 gap-2">${STORES.map(s=>h`<${Tile} key=${s[0]} on=${p.stores.includes(s[0])} f=${()=>tg('stores',s[0])} cls="h-24 flex flex-col items-center justify-center gap-1 text-xs"><span className="text-2xl">${s[2]}</span>${s[1]}<//>`)}</div>`;
+ if(sk==='who')return h`<div className="space-y-3"><${Counter} label="Взрослые" sub="1 порция" v=${p.adults} set=${v=>up({adults:v})} min=${1}/><${Counter} label="Дети" sub="0,5 порции" v=${p.kids} set=${v=>up({kids:v})}/><div className="rounded-3xl bg-[#F4D58D] p-5 text-center"><div className="text-sm text-stone-600">Итого на один приём</div><div className="text-4xl font-extrabold text-[#C8501A]">${fmt(portionsOf(p))} порц.</div></div></div>`;
+ if(sk==='budget')return h`<${Budget} p=${p} up=${up}/>`;
+ if(sk==='meals')return h`<div className="space-y-2">${MEALS.map(m=>h`<button key=${m} onClick=${()=>tg('meals',m)} className="w-full bg-white rounded-3xl p-4 flex items-center gap-3 font-bold text-stone-700"><span className=${`w-7 h-7 rounded-lg flex items-center justify-center ${p.meals.includes(m)?'bg-[#F27A3F] text-white':'border-2 border-stone-300'}`}>${p.meals.includes(m)&&h`<${Ic} n="check" s=${16}/>`}</span>${m}</button>`)}</div>`;
+ if(sk==='days')return h`<div className="grid grid-cols-4 gap-2">${DAYS.map(d=>h`<${Tile} key=${d} on=${p.days.includes(d)} f=${()=>tg('days',d)} cls="h-16 text-lg">${d}<//>`)}</div>`;
+ if(sk==='equip')return h`<div className="rounded-3xl bg-gradient-to-b from-[#FFF8E7] to-[#E9D3A8] p-3 border-b-8 border-[#B98A55]"><div className="grid grid-cols-2 gap-2">${EQUIP.map(e=>h`<button key=${e[0]} onClick=${()=>tg('equip',e[0])} className=${`rounded-2xl py-4 flex flex-col items-center gap-1 text-xs font-bold transition active:scale-95 ${p.equip.includes(e[0])?'bg-[#F27A3F] text-white ring-4 ring-[#F4D58D] scale-105':'bg-white/80 text-stone-700'}`}><span className="text-3xl">${e[1]}</span>${e[0]}</button>`)}</div></div>`;
+ if(sk==='diet')return h`<div className="grid grid-cols-2 gap-2">${DIETS.map(d=>h`<${Tile} key=${d} on=${p.diet.includes(d)} f=${()=>tg('diet',d)} cls="h-16">${d}<//>`)}</div>`;
+ if(sk==='style')return h`<div className="grid grid-cols-2 gap-2">${STYLES.map(s=>h`<${Tile} key=${s[0]} on=${p.style.includes(s[0])} f=${()=>tg('style',s[0])} cls="h-24 flex flex-col items-center justify-center gap-1"><span className="text-2xl">${s[1]}</span>${s[0]}<//>`)}</div>`;
+ if(sk==='kbju')return h`<div className="space-y-3"><${Tile} on=${p.kbju==='no'} f=${()=>up({kbju:'no'})} cls="w-full py-5 text-base">Нет, без подсчётов<//><${Tile} on=${p.kbju==='yes'} f=${()=>up({kbju:'yes'})} cls="w-full py-5 text-base">Да, задать цель КБЖУ<//>${p.kbju==='yes'&&h`<div className="bg-white rounded-3xl p-4"><div className="text-sm text-stone-500 text-center">Калорий в день</div><div className="flex items-center justify-center gap-4 my-2"><button onClick=${()=>up({goal:Math.max(1200,p.goal-100)})} className="w-10 h-10 rounded-full bg-[#FAF3E0] flex items-center justify-center"><${Ic} n="minus"/></button><span className="text-3xl font-extrabold">${p.goal}</span><button onClick=${()=>up({goal:Math.min(3500,p.goal+100)})} className="w-10 h-10 rounded-full bg-[#F27A3F] text-white flex items-center justify-center"><${Ic} n="plus"/></button></div><div className="grid grid-cols-3 gap-2 text-center text-xs font-bold"><div className="bg-[#FAF3E0] rounded-2xl py-2">Б ${Math.round(p.goal*.3/4)} г</div><div className="bg-[#FAF3E0] rounded-2xl py-2">Ж ${Math.round(p.goal*.3/9)} г</div><div className="bg-[#FAF3E0] rounded-2xl py-2">У ${Math.round(p.goal*.4/4)} г</div></div></div>`}</div>`;
+ if(sk==='stop'){const all=[...STOP,...p.stop.filter(x=>!STOP.includes(x))];const add=q.trim();return h`<div className="space-y-3"><${Search} v=${q} set=${setQ} ph="Найти или добавить продукт"/>${add&&!all.some(x=>x.toLowerCase()===add.toLowerCase())&&h`<button onClick=${()=>{up({stop:[...p.stop,add]});setQ('')}} className="text-sm font-bold text-[#C8501A]">+ Добавить «${add}»</button>`}<div className="flex flex-wrap gap-2">${all.filter(x=>x.toLowerCase().includes(q.toLowerCase())).map(x=>h`<button key=${x} onClick=${()=>tg('stop',x)} className=${`px-4 py-2 rounded-full text-sm font-bold ${p.stop.includes(x)?'bg-[#F27A3F] text-white':'bg-white text-stone-700'}`}>${x}</button>`)}</div></div>`}
+ const items=Object.entries(ING).filter(([n,v])=>(cat==='Всё'||v[1]===cat)&&n.toLowerCase().includes(q.toLowerCase()));
+ return h`<div className="space-y-3"><${Search} v=${q} set=${setQ} ph="Поиск продуктов"/><div className="flex gap-2 overflow-x-auto pb-1">${CATS.map(c=>h`<button key=${c} onClick=${()=>setCat(c)} className=${`px-4 py-2 rounded-full text-sm font-bold whitespace-nowrap ${cat===c?'bg-[#F27A3F] text-white':'bg-white text-stone-700'}`}>${c}</button>`)}</div><div className="grid grid-cols-3 gap-2">${items.map(([n,v])=>h`<${Tile} key=${n} on=${p.home.includes(n)} f=${()=>tg('home',n)} cls="h-20 flex flex-col items-center justify-center text-xs"><span className="text-2xl">${v[0]}</span>${n}<//>`)}</div></div>`;
+}
+
+function Timer({s}){const[l,setL]=useState(s);const[on,setOn]=useState(false);
+ useEffect(()=>{if(!on)return;const t=setInterval(()=>setL(x=>{if(x<=1){setOn(false);return 0}return x-1}),1000);return()=>clearInterval(t)},[on]);
+ const mm=Math.floor(l/60),ss=String(l%60).padStart(2,'0');
+ return h`<button onClick=${()=>{if(l===0)setL(s);else setOn(!on)}} className=${`mt-2 inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-sm font-bold ${on?'bg-[#F27A3F] text-white':l===0?'bg-green-500 text-white':'bg-[#F4D58D] text-stone-800'}`}><${Ic} n="clock" s=${16}/>${l===0?'Готово! Ещё раз':`${mm}:${ss} · ${on?'пауза':'старт'}`}</button>`}
+
+function Recipe({d,p,close}){const por=portionsOf(p);
+ return h`<div className="absolute inset-0 bg-[#FAF3E0] z-20 flex flex-col"><div className="top p-4 flex items-center justify-between"><div className="font-extrabold text-lg">${d.e} ${d.n}</div><button onClick=${close} className="w-10 h-10 bg-white rounded-full flex items-center justify-center"><${Ic} n="x"/></button></div>
+ <div className="flex-1 overflow-y-auto p-4 space-y-4"><div className="flex gap-2 text-sm font-bold"><span className="bg-white rounded-full px-3 py-1">⏱ ${d.t} мин</span><span className="bg-white rounded-full px-3 py-1">🍽 ${fmt(por)} порц.</span></div>
+ <div className="bg-white rounded-3xl p-4"><div className="font-extrabold mb-2">Ингредиенты на семью</div>${d.ing.map(i=>h`<div key=${i[0]} className="flex justify-between py-1.5 border-b border-stone-100 last:border-0"><span>${i[0]}${p.home.includes(i[0])?' 🏠':''}</span><b>${fmt(i[1]*por)} ${i[2]}</b></div>`)}</div>
+ <div className="space-y-3">${d.steps.map((s,k)=>h`<div key=${k} className="bg-white rounded-3xl p-4 flex gap-3"><div className="w-8 h-8 shrink-0 rounded-full bg-[#F27A3F] text-white font-extrabold flex items-center justify-center">${k+1}</div><div><div>${s[0]}</div>${s[1]&&h`<${Timer} s=${s[1]}/>`}</div></div>`)}</div></div></div>`}
+
+function Cart({p,menu,setMenu}){const [msg,setMsg]=useState('');const k=kOf(p),por=portionsOf(p),store=STORES.find(s=>s[0]===p.stores[0]);const [done,setDone]=useState([]);
+ const list=useMemo(()=>basket(p,menu),[menu,p]);
+ const buy=list.filter(x=>!p.home.includes(x.n)),home=list.filter(x=>p.home.includes(x.n));
+ const total=Math.round(buy.reduce((s,x)=>s+x.c,0)),saved=Math.round(home.reduce((s,x)=>s+x.c,0));
+ const lim=limit(p),over=lim!=null&&total>lim;
+ const cheaper=async()=>{const m=await api.cheapen(p,menu);setMenu(m);setMsg(totalOf(p,m)>lim?'Дешевле подобрать не удалось: поднимите бюджет или уберите часть стоп-листа.':'Заменили дорогие блюда на более бюджетные.')};
+ const row=(x,h0)=>h`<button key=${x.n} disabled=${h0} onClick=${()=>setDone(done.includes(x.n)?done.filter(y=>y!==x.n):[...done,x.n])} className="w-full bg-white rounded-2xl p-3 flex items-center gap-3 text-left"><span className=${`w-6 h-6 rounded-lg flex items-center justify-center shrink-0 ${h0||done.includes(x.n)?'bg-[#F27A3F] text-white':'border-2 border-stone-300'}`}>${(h0||done.includes(x.n))&&h`<${Ic} n="check" s=${14}/>`}</span><span className=${`flex-1 ${h0||done.includes(x.n)?'line-through text-stone-400':''}`}>${ING[x.n]?.[0] || '🛒'} ${x.n} · ${fmt(x.q)} ${x.u}</span><b className=${h0?'text-stone-400 line-through':''}>${Math.round(x.c)} ₽</b></button>`;
+ return h`<div className="p-4 space-y-3"><div className="rounded-3xl bg-[#F27A3F] text-white p-5"><div className="text-sm opacity-90">${store[2]} ${store[1]} · итого</div><div className="text-4xl font-extrabold">${total} ₽</div>${saved>0&&h`<div className="text-sm mt-1">Уже дома на ${saved} ₽ — вычли из списка</div>`}</div>
+ ${lim!=null&&h`<div className="bg-white rounded-3xl p-4"><div className="flex justify-between text-sm font-extrabold"><span>Корзина ${total} ₽</span><span>Бюджет ${lim} ₽</span></div><div className="h-4 rounded-full bg-stone-200 mt-2 overflow-hidden"><div className=${`h-full rounded-full transition-all duration-500 ${over?'bg-red-500':'bg-emerald-500'}`} style=${{width:Math.min(100,total/lim*100)+'%'}}></div></div>${p.days.length<7&&h`<div className="text-xs text-stone-500 mt-1">Недельный бюджет ${p.budget} ₽ пересчитан на ${p.days.length} дн.</div>`}${over?h`<div className="mt-3 flex items-center gap-3"><div className="flex-1 text-sm text-red-600 font-bold">⚠ Превышение на ${total-lim} ₽</div><button onClick=${cheaper} className="px-4 py-2 rounded-2xl bg-[#F27A3F] text-white font-extrabold text-sm active:scale-95">Подешевле</button></div>`:h`<div className="mt-3 text-sm font-bold text-emerald-600">✅ Укладываетесь, остаётся ${lim-total} ₽</div>`}${msg&&h`<div className="text-xs text-stone-500 mt-2">${msg}</div>`}</div>`}
+ ${buy.map(x=>row(x,false))}${home.length>0&&h`<div className="text-sm font-bold text-stone-500 pt-2">🏠 Уже есть дома</div>`}${home.map(x=>row(x,true))}</div>`}
+
+function Home({p,menu,setMenu}){const [day,setDay]=useState(p.days[0]);const [tab,setTab]=useState('menu');const [rec,setRec]=useState(null);const k=kOf(p);
+ const swap=async(ml)=>{const id=await api.swapDish(p,day,ml,menu[day][ml],menu);setMenu({...menu,[day]:{...menu[day],[ml]:id}})};
+ return h`<div className="flex flex-col h-full relative"><div className="top p-4 pb-2"><div className="text-xl font-extrabold text-stone-800">Меню семьи</div><div className="text-xs text-stone-600">${fmt(portionsOf(p))} порц. · ${STORES.find(s=>s[0]===p.stores[0])[1]}${p.kbju==='yes'?` · цель ${p.goal} ккал`:''}</div></div>
+ <div className="flex-1 overflow-y-auto">${tab==='menu'?h`<div className="p-4 pt-1 space-y-3"><div className="flex gap-2 overflow-x-auto pb-1">${p.days.map(d=>h`<button key=${d} onClick=${()=>setDay(d)} className=${`px-4 py-2 rounded-full font-extrabold ${day===d?'bg-[#F27A3F] text-white':'bg-white text-stone-700'}`}>${d}</button>`)}</div>
+ ${p.meals.map(ml=>{const d=byId(menu[day][ml]);return h`<div key=${ml}><div className="text-sm font-extrabold text-stone-600 mb-1">${ml}</div><div className="bg-white rounded-3xl p-3 flex items-center gap-3 shadow-sm"><button onClick=${()=>setRec(d)} className="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#F4D58D] to-[#F9B572] flex items-center justify-center text-4xl shrink-0">${d.e}</button><button onClick=${()=>setRec(d)} className="flex-1 text-left"><div className="font-extrabold leading-tight">${d.n}</div><div className="text-xs text-stone-500 mt-1 flex items-center gap-1"><${Ic} n="clock" s=${12}/>${d.t} мин</div><div className="text-sm font-extrabold text-[#C8501A] mt-1">${dishPrice(d,k)} ₽ / порция</div></button><button onClick=${()=>swap(ml)} aria-label="Заменить" className="w-10 h-10 rounded-full bg-[#FAF3E0] text-[#F27A3F] flex items-center justify-center active:rotate-180 transition"><${Ic} n="refresh"/></button></div></div>`})}</div>`:h`<${Cart} p=${p} menu=${menu} setMenu=${setMenu}/>`}</div>
+ <div className="flex bg-white border-t border-stone-100 p-2 gap-2">${[['menu','Меню','menu'],['cart','Корзина','cart']].map(t=>h`<button key=${t[0]} onClick=${()=>setTab(t[0])} className=${`flex-1 py-2 rounded-2xl flex flex-col items-center text-xs font-extrabold ${tab===t[0]?'bg-[#F27A3F] text-white':'text-stone-500'}`}><${Ic} n=${t[2]}/>${t[1]}</button>`)}</div>
+ ${rec&&h`<${Recipe} d=${rec} p=${p} close=${()=>setRec(null)}/>`}</div>`}
+
+function App(){const restored=saved?.menu&&Object.values(saved.menu).every(day=>day&&Object.values(day).every(id=>DISHES.some(d=>d.id===id)))?saved.menu:null;
+  const [i,setI]=useState(restored?10:0);const [p,setP]=useState(INIT);const [menu,setMenu]=useState(restored);const [busy,setBusy]=useState(false);
+ const up=v=>setP(o=>({...o,...v}));
+  useEffect(()=>{writeSaved(p,menu)},[p,menu]);
+ const ok=[p.stores.length,p.adults,1,p.meals.length,p.days.length,1,1,1,1,1,1][i];
+ const next=async()=>{if(i<10)return setI(i+1);setBusy(true);setMenu(await api.generateMenu({...p,days:DAYS.filter(d=>p.days.includes(d)),meals:MEALS.filter(m=>p.meals.includes(m))}));setBusy(false)};
+ const pp=menu?{...p,days:DAYS.filter(d=>p.days.includes(d)),meals:MEALS.filter(m=>p.meals.includes(m))}:p;
+ if(menu)return h`<div className="card"><${Home} p=${pp} menu=${menu} setMenu=${setMenu}/></div>`;
+ return h`<div className="card"><div className="top p-4 pb-3"><div className="flex items-center gap-3"><button onClick=${()=>setI(Math.max(0,i-1))} aria-label="Назад" className=${`w-10 h-10 bg-white rounded-full flex items-center justify-center ${i===0?'opacity-30':''}`}><${Ic} n="back"/></button><div className="flex-1 h-3 rounded-full bg-white/70 overflow-hidden"><div className="h-full bg-[#F27A3F] rounded-full transition-all duration-500" style=${{width:`${(i+1)/11*100}%`}}></div></div><span className="text-xs font-extrabold text-stone-600">${i+1}/11</span></div><h1 className="text-2xl font-extrabold text-stone-800 mt-4">${TITLES[i]}</h1></div>
+ <div className="flex-1 overflow-y-auto px-4 pb-4"><${Step} key=${i} i=${i} p=${p} up=${up}/></div>
+ <div className="p-4 bg-[#FAF3E0]"><${Btn} f=${next} dis=${!ok||busy}>${busy?'Составляем меню…':i<10?'Далее':'Создать меню 🍽'}<//></div></div>`}
+
+/* Автономные данные: локальный app-data.json (без localhost:3000) */
+const applyPrices=(prices)=>{if(!prices)return;for(const [name,v] of Object.entries(prices)){const p=typeof v==='number'?v:(v.perekrestok??Object.values(v)[0]);DISHES.forEach(x=>x.ing.forEach(i=>{if(i[0]===name)i[3]=p}))}};
+(async()=>{
+  try{
+    const r=await fetch('./app-data.json');
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    const d=await r.json();
+    const data=d?.data??d;
+    if(data.dishes?.length){
+      DISHES=data.dishes;
+      NEED=Object.fromEntries(DISHES.map(x=>[x.id,x.need||[]]));
+      applyPrices(data.prices);
+    }else applyPrices(data.prices);
+  }catch(e){/* офлайн-фоллбэк: встроенные блюда */}
+  ReactDOM.createRoot(document.getElementById('root')).render(h`<${App}/>`);
+})();
+</script>
+</body>
+</html>

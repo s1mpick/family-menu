@@ -1,0 +1,450 @@
+{
+  "updatedAt": 1796994579372,
+  "prices": {
+    "Помидоры": {
+      "vkusvill": 16,
+      "perekrestok": 13,
+      "kuper": 11
+    },
+    "Огурцы": {
+      "vkusvill": 13,
+      "perekrestok": 11,
+      "kuper": 9
+    },
+    "Свёкла": {
+      "vkusvill": 7,
+      "perekrestok": 6,
+      "kuper": 5
+    },
+    "Капуста": {
+      "vkusvill": 9,
+      "perekrestok": 8,
+      "kuper": 6
+    },
+    "Картофель": {
+      "vkusvill": 9,
+      "perekrestok": 8,
+      "kuper": 6
+    },
+    "Лук": {
+      "vkusvill": 4,
+      "perekrestok": 3,
+      "kuper": 3
+    },
+    "Морковь": {
+      "vkusvill": 5,
+      "perekrestok": 4,
+      "kuper": 4
+    },
+    "Бананы": {
+      "vkusvill": 22,
+      "perekrestok": 19,
+      "kuper": 15
+    },
+    "Яблоки": {
+      "vkusvill": 23,
+      "perekrestok": 20,
+      "kuper": 16
+    },
+    "Ягоды": {
+      "vkusvill": 42,
+      "perekrestok": 36,
+      "kuper": 29
+    },
+    "Кабачки": {
+      "vkusvill": 13,
+      "perekrestok": 11,
+      "kuper": 9
+    },
+    "Брокколи": {
+      "vkusvill": 23,
+      "perekrestok": 20,
+      "kuper": 16
+    },
+    "Грибы": {
+      "vkusvill": 36,
+      "perekrestok": 31,
+      "kuper": 25
+    },
+    "Перец болгарский": {
+      "vkusvill": 21,
+      "perekrestok": 18,
+      "kuper": 14
+    },
+    "Баклажан": {
+      "vkusvill": 17,
+      "perekrestok": 15,
+      "kuper": 12
+    },
+    "Чеснок": {
+      "vkusvill": 8,
+      "perekrestok": 7,
+      "kuper": 5
+    },
+    "Лимон": {
+      "vkusvill": 12,
+      "perekrestok": 10,
+      "kuper": 8
+    },
+    "Авокадо": {
+      "vkusvill": 42,
+      "perekrestok": 36,
+      "kuper": 29
+    },
+    "Зелень": {
+      "vkusvill": 17,
+      "perekrestok": 15,
+      "kuper": 12
+    },
+    "Салат листовой": {
+      "vkusvill": 18,
+      "perekrestok": 16,
+      "kuper": 13
+    },
+    "Тыква": {
+      "vkusvill": 9,
+      "perekrestok": 8,
+      "kuper": 6
+    },
+    "Горошек зелёный": {
+      "vkusvill": 16,
+      "perekrestok": 13,
+      "kuper": 11
+    },
+    "Редис": {
+      "vkusvill": 10,
+      "perekrestok": 9,
+      "kuper": 7
+    },
+    "Апельсин": {
+      "vkusvill": 14,
+      "perekrestok": 12,
+      "kuper": 10
+    },
+    "Груша": {
+      "vkusvill": 18,
+      "perekrestok": 16,
+      "kuper": 13
+    },
+    "Виноград": {
+      "vkusvill": 25,
+      "perekrestok": 21,
+      "kuper": 17
+    },
+    "Шпинат": {
+      "vkusvill": 25,
+      "perekrestok": 21,
+      "kuper": 17
+    },
+    "Говядина": {
+      "vkusvill": 78,
+      "perekrestok": 67,
+      "kuper": 54
+    },
+    "Куриное филе": {
+      "vkusvill": 59,
+      "perekrestok": 50,
+      "kuper": 41
+    },
+    "Свинина": {
+      "vkusvill": 65,
+      "perekrestok": 56,
+      "kuper": 45
+    },
+    "Фарш": {
+      "vkusvill": 62,
+      "perekrestok": 54,
+      "kuper": 43
+    },
+    "Куриные бёдра": {
+      "vkusvill": 39,
+      "perekrestok": 34,
+      "kuper": 27
+    },
+    "Куриные крылья": {
+      "vkusvill": 33,
+      "perekrestok": 28,
+      "kuper": 23
+    },
+    "Индейка": {
+      "vkusvill": 65,
+      "perekrestok": 56,
+      "kuper": 45
+    },
+    "Стейк": {
+      "vkusvill": 124,
+      "perekrestok": 106,
+      "kuper": 86
+    },
+    "Рыба": {
+      "vkusvill": 104,
+      "perekrestok": 90,
+      "kuper": 72
+    },
+    "Лосось": {
+      "vkusvill": 156,
+      "perekrestok": 134,
+      "kuper": 108
+    },
+    "Тунец консервированный": {
+      "vkusvill": 117,
+      "perekrestok": 101,
+      "kuper": 81
+    },
+    "Креветки": {
+      "vkusvill": 143,
+      "perekrestok": 123,
+      "kuper": 99
+    },
+    "Бекон": {
+      "vkusvill": 91,
+      "perekrestok": 78,
+      "kuper": 63
+    },
+    "Сосиски": {
+      "vkusvill": 46,
+      "perekrestok": 39,
+      "kuper": 32
+    },
+    "Ветчина": {
+      "vkusvill": 72,
+      "perekrestok": 62,
+      "kuper": 50
+    },
+    "Творог": {
+      "vkusvill": 65,
+      "perekrestok": 56,
+      "kuper": 45
+    },
+    "Яйца": {
+      "vkusvill": 55,
+      "perekrestok": 47,
+      "kuper": 38
+    },
+    "Сметана": {
+      "vkusvill": 13,
+      "perekrestok": 11,
+      "kuper": 9
+    },
+    "Молоко": {
+      "vkusvill": 10,
+      "perekrestok": 9,
+      "kuper": 7
+    },
+    "Сливки": {
+      "vkusvill": 20,
+      "perekrestok": 17,
+      "kuper": 14
+    },
+    "Йогурт": {
+      "vkusvill": 39,
+      "perekrestok": 34,
+      "kuper": 27
+    },
+    "Сыр творожный": {
+      "vkusvill": 36,
+      "perekrestok": 31,
+      "kuper": 25
+    },
+    "Сыр твёрдый": {
+      "vkusvill": 78,
+      "perekrestok": 67,
+      "kuper": 54
+    },
+    "Пармезан": {
+      "vkusvill": 143,
+      "perekrestok": 123,
+      "kuper": 99
+    },
+    "Масло сливочное": {
+      "vkusvill": 104,
+      "perekrestok": 90,
+      "kuper": 72
+    },
+    "Кефир": {
+      "vkusvill": 9,
+      "perekrestok": 8,
+      "kuper": 6
+    },
+    "Майонез": {
+      "vkusvill": 23,
+      "perekrestok": 20,
+      "kuper": 16
+    },
+    "Сыр фета": {
+      "vkusvill": 91,
+      "perekrestok": 78,
+      "kuper": 63
+    },
+    "Мука": {
+      "vkusvill": 4,
+      "perekrestok": 3,
+      "kuper": 3
+    },
+    "Овсянка": {
+      "vkusvill": 10,
+      "perekrestok": 9,
+      "kuper": 7
+    },
+    "Гречка": {
+      "vkusvill": 13,
+      "perekrestok": 11,
+      "kuper": 9
+    },
+    "Макароны": {
+      "vkusvill": 14,
+      "perekrestok": 12,
+      "kuper": 10
+    },
+    "Рис": {
+      "vkusvill": 13,
+      "perekrestok": 11,
+      "kuper": 9
+    },
+    "Хлеб": {
+      "vkusvill": 10,
+      "perekrestok": 9,
+      "kuper": 7
+    },
+    "Хлебцы": {
+      "vkusvill": 18,
+      "perekrestok": 16,
+      "kuper": 13
+    },
+    "Орехи": {
+      "vkusvill": 33,
+      "perekrestok": 28,
+      "kuper": 23
+    },
+    "Сухофрукты": {
+      "vkusvill": 33,
+      "perekrestok": 28,
+      "kuper": 23
+    },
+    "Мёд": {
+      "vkusvill": 26,
+      "perekrestok": 22,
+      "kuper": 18
+    },
+    "Сахар": {
+      "vkusvill": 10,
+      "perekrestok": 9,
+      "kuper": 7
+    },
+    "Соль": {
+      "vkusvill": 3,
+      "perekrestok": 2,
+      "kuper": 2
+    },
+    "Масло растительное": {
+      "vkusvill": 17,
+      "perekrestok": 15,
+      "kuper": 12
+    },
+    "Специи": {
+      "vkusvill": 8,
+      "perekrestok": 7,
+      "kuper": 5
+    },
+    "Паста томатная": {
+      "vkusvill": 20,
+      "perekrestok": 17,
+      "kuper": 14
+    },
+    "Томаты в собственном соку": {
+      "vkusvill": 21,
+      "perekrestok": 18,
+      "kuper": 14
+    },
+    "Кукуруза консервированная": {
+      "vkusvill": 18,
+      "perekrestok": 16,
+      "kuper": 13
+    },
+    "Горошек консервированный": {
+      "vkusvill": 17,
+      "perekrestok": 15,
+      "kuper": 12
+    },
+    "Кофе": {
+      "vkusvill": 72,
+      "perekrestok": 62,
+      "kuper": 50
+    },
+    "Какао": {
+      "vkusvill": 39,
+      "perekrestok": 34,
+      "kuper": 27
+    },
+    "Гранола": {
+      "vkusvill": 46,
+      "perekrestok": 39,
+      "kuper": 32
+    },
+    "Арахисовая паста": {
+      "vkusvill": 52,
+      "perekrestok": 45,
+      "kuper": 36
+    },
+    "Шоколад": {
+      "vkusvill": 65,
+      "perekrestok": 56,
+      "kuper": 45
+    },
+    "Печенье": {
+      "vkusvill": 39,
+      "perekrestok": 34,
+      "kuper": 27
+    },
+    "Разрыхлитель": {
+      "vkusvill": 16,
+      "perekrestok": 13,
+      "kuper": 11
+    },
+    "Лаваш": {
+      "vkusvill": 16,
+      "perekrestok": 13,
+      "kuper": 11
+    },
+    "Соевый соус": {
+      "vkusvill": 23,
+      "perekrestok": 20,
+      "kuper": 16
+    },
+    "Корица": {
+      "vkusvill": 12,
+      "perekrestok": 10,
+      "kuper": 8
+    },
+    "Оливки": {
+      "vkusvill": 29,
+      "perekrestok": 25,
+      "kuper": 20
+    },
+    "Огурцы солёные": {
+      "vkusvill": 13,
+      "perekrestok": 11,
+      "kuper": 9
+    },
+    "Нут": {
+      "vkusvill": 16,
+      "perekrestok": 13,
+      "kuper": 11
+    },
+    "Чечевица": {
+      "vkusvill": 14,
+      "perekrestok": 12,
+      "kuper": 10
+    },
+    "Уксус": {
+      "vkusvill": 8,
+      "perekrestok": 7,
+      "kuper": 5
+    },
+    "Перловка": {
+      "vkusvill": 10,
+      "perekrestok": 9,
+      "kuper": 7
+    }
+  }
+}

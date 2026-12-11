@@ -273,6 +273,14 @@ export async function updatePrices({ force = false, verbose = false } = {}) {
     await sleep(120 + Math.random() * 180);
   }
 
+  const signature = (obj) => Object.keys(obj || {}).sort()
+    .map((n) => n + ':' + ['vkusvill', 'perekrestok', 'kuper', 'unit', 'source'].map((k) => obj[n]?.[k]).join('|'))
+    .join(';');
+  if (old && signature(old.prices) === signature(prices)) {
+    if (verbose) console.log('Цены не изменились — перезапись файлов пропущена.');
+    return old.prices;
+  }
+
   const payload = {
     updatedAt: Date.now(),
     updatedISO: new Date().toISOString(),

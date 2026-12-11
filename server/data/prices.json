@@ -1,450 +1,635 @@
 {
-  "updatedAt": 1796994579372,
+  "updatedAt": 1796997492423,
+  "updatedISO": "2026-12-11T13:58:12.423Z",
+  "meta": {
+    "source": "fallback",
+    "liveCount": 0,
+    "fallbackCount": 89,
+    "unitNote": "Цены указаны строго за 100 г / 100 мл / 1 шт."
+  },
   "prices": {
     "Помидоры": {
-      "vkusvill": 16,
-      "perekrestok": 13,
-      "kuper": 11
+      "vkusvill": 43.8,
+      "perekrestok": 35,
+      "kuper": 31.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Огурцы": {
-      "vkusvill": 13,
-      "perekrestok": 11,
-      "kuper": 9
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Свёкла": {
-      "vkusvill": 7,
-      "perekrestok": 6,
-      "kuper": 5
+      "vkusvill": 10,
+      "perekrestok": 8,
+      "kuper": 7.2,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Капуста": {
-      "vkusvill": 9,
-      "perekrestok": 8,
-      "kuper": 6
+      "vkusvill": 11.3,
+      "perekrestok": 9,
+      "kuper": 8.1,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Картофель": {
-      "vkusvill": 9,
-      "perekrestok": 8,
-      "kuper": 6
+      "vkusvill": 12.5,
+      "perekrestok": 10,
+      "kuper": 9,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Лук": {
-      "vkusvill": 4,
-      "perekrestok": 3,
-      "kuper": 3
+      "vkusvill": 7.5,
+      "perekrestok": 6,
+      "kuper": 5.4,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Морковь": {
-      "vkusvill": 5,
-      "perekrestok": 4,
-      "kuper": 4
+      "vkusvill": 8.8,
+      "perekrestok": 7,
+      "kuper": 6.3,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Бананы": {
-      "vkusvill": 22,
-      "perekrestok": 19,
-      "kuper": 15
+      "vkusvill": 17.5,
+      "perekrestok": 14,
+      "kuper": 12.6,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Яблоки": {
-      "vkusvill": 23,
-      "perekrestok": 20,
-      "kuper": 16
+      "vkusvill": 22.5,
+      "perekrestok": 18,
+      "kuper": 16.2,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Ягоды": {
-      "vkusvill": 42,
-      "perekrestok": 36,
-      "kuper": 29
+      "vkusvill": 75,
+      "perekrestok": 60,
+      "kuper": 54,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Кабачки": {
-      "vkusvill": 13,
-      "perekrestok": 11,
-      "kuper": 9
+      "vkusvill": 18.8,
+      "perekrestok": 15,
+      "kuper": 13.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Брокколи": {
-      "vkusvill": 23,
-      "perekrestok": 20,
-      "kuper": 16
+      "vkusvill": 43.8,
+      "perekrestok": 35,
+      "kuper": 31.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Грибы": {
-      "vkusvill": 36,
-      "perekrestok": 31,
-      "kuper": 25
+      "vkusvill": 68.8,
+      "perekrestok": 55,
+      "kuper": 49.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Перец болгарский": {
-      "vkusvill": 21,
-      "perekrestok": 18,
-      "kuper": 14
+      "vkusvill": 43.8,
+      "perekrestok": 35,
+      "kuper": 31.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Баклажан": {
-      "vkusvill": 17,
-      "perekrestok": 15,
-      "kuper": 12
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Чеснок": {
-      "vkusvill": 8,
-      "perekrestok": 7,
-      "kuper": 5
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Лимон": {
-      "vkusvill": 12,
-      "perekrestok": 10,
-      "kuper": 8
+      "vkusvill": 22.5,
+      "perekrestok": 18,
+      "kuper": 16.2,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Авокадо": {
-      "vkusvill": 42,
-      "perekrestok": 36,
-      "kuper": 29
+      "vkusvill": 75,
+      "perekrestok": 60,
+      "kuper": 54,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Зелень": {
-      "vkusvill": 17,
-      "perekrestok": 15,
-      "kuper": 12
+      "vkusvill": 50,
+      "perekrestok": 40,
+      "kuper": 36,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Салат листовой": {
-      "vkusvill": 18,
-      "perekrestok": 16,
-      "kuper": 13
+      "vkusvill": 62.5,
+      "perekrestok": 50,
+      "kuper": 45,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Тыква": {
-      "vkusvill": 9,
-      "perekrestok": 8,
-      "kuper": 6
+      "vkusvill": 12.5,
+      "perekrestok": 10,
+      "kuper": 9,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Горошек зелёный": {
-      "vkusvill": 16,
-      "perekrestok": 13,
-      "kuper": 11
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Редис": {
-      "vkusvill": 10,
-      "perekrestok": 9,
-      "kuper": 7
+      "vkusvill": 25,
+      "perekrestok": 20,
+      "kuper": 18,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Апельсин": {
-      "vkusvill": 14,
-      "perekrestok": 12,
-      "kuper": 10
+      "vkusvill": 18.8,
+      "perekrestok": 15,
+      "kuper": 13.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Груша": {
-      "vkusvill": 18,
-      "perekrestok": 16,
-      "kuper": 13
+      "vkusvill": 25,
+      "perekrestok": 20,
+      "kuper": 18,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Виноград": {
-      "vkusvill": 25,
-      "perekrestok": 21,
-      "kuper": 17
+      "vkusvill": 37.5,
+      "perekrestok": 30,
+      "kuper": 27,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Шпинат": {
-      "vkusvill": 25,
-      "perekrestok": 21,
-      "kuper": 17
+      "vkusvill": 75,
+      "perekrestok": 60,
+      "kuper": 54,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Говядина": {
-      "vkusvill": 78,
-      "perekrestok": 67,
-      "kuper": 54
+      "vkusvill": 106.3,
+      "perekrestok": 85,
+      "kuper": 76.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Куриное филе": {
-      "vkusvill": 59,
-      "perekrestok": 50,
-      "kuper": 41
+      "vkusvill": 52.5,
+      "perekrestok": 42,
+      "kuper": 37.8,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Свинина": {
-      "vkusvill": 65,
-      "perekrestok": 56,
-      "kuper": 45
+      "vkusvill": 68.8,
+      "perekrestok": 55,
+      "kuper": 49.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Фарш": {
-      "vkusvill": 62,
-      "perekrestok": 54,
-      "kuper": 43
+      "vkusvill": 68.8,
+      "perekrestok": 55,
+      "kuper": 49.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Куриные бёдра": {
-      "vkusvill": 39,
-      "perekrestok": 34,
-      "kuper": 27
+      "vkusvill": 37.5,
+      "perekrestok": 30,
+      "kuper": 27,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Куриные крылья": {
-      "vkusvill": 33,
-      "perekrestok": 28,
-      "kuper": 23
+      "vkusvill": 43.8,
+      "perekrestok": 35,
+      "kuper": 31.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Индейка": {
-      "vkusvill": 65,
-      "perekrestok": 56,
-      "kuper": 45
+      "vkusvill": 68.8,
+      "perekrestok": 55,
+      "kuper": 49.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Стейк": {
-      "vkusvill": 124,
-      "perekrestok": 106,
-      "kuper": 86
+      "vkusvill": 150,
+      "perekrestok": 120,
+      "kuper": 108,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Рыба": {
-      "vkusvill": 104,
+      "vkusvill": 112.5,
       "perekrestok": 90,
-      "kuper": 72
+      "kuper": 81,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Лосось": {
-      "vkusvill": 156,
-      "perekrestok": 134,
-      "kuper": 108
+      "vkusvill": 187.5,
+      "perekrestok": 150,
+      "kuper": 135,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Тунец консервированный": {
-      "vkusvill": 117,
-      "perekrestok": 101,
-      "kuper": 81
+      "vkusvill": 125,
+      "perekrestok": 100,
+      "kuper": 90,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Креветки": {
-      "vkusvill": 143,
-      "perekrestok": 123,
-      "kuper": 99
+      "vkusvill": 187.5,
+      "perekrestok": 150,
+      "kuper": 135,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Бекон": {
-      "vkusvill": 91,
-      "perekrestok": 78,
-      "kuper": 63
+      "vkusvill": 112.5,
+      "perekrestok": 90,
+      "kuper": 81,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Сосиски": {
-      "vkusvill": 46,
-      "perekrestok": 39,
-      "kuper": 32
+      "vkusvill": 56.3,
+      "perekrestok": 45,
+      "kuper": 40.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Ветчина": {
-      "vkusvill": 72,
-      "perekrestok": 62,
-      "kuper": 50
+      "vkusvill": 87.5,
+      "perekrestok": 70,
+      "kuper": 63,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Творог": {
-      "vkusvill": 65,
-      "perekrestok": 56,
-      "kuper": 45
+      "vkusvill": 56.3,
+      "perekrestok": 45,
+      "kuper": 40.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Яйца": {
-      "vkusvill": 55,
-      "perekrestok": 47,
-      "kuper": 38
+      "vkusvill": 16.3,
+      "perekrestok": 13,
+      "kuper": 11.7,
+      "unit": "шт",
+      "source": "fallback"
     },
     "Сметана": {
-      "vkusvill": 13,
-      "perekrestok": 11,
-      "kuper": 9
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Молоко": {
-      "vkusvill": 10,
-      "perekrestok": 9,
-      "kuper": 7
+      "vkusvill": 12.5,
+      "perekrestok": 10,
+      "kuper": 9,
+      "unit": "100 мл",
+      "source": "fallback"
     },
     "Сливки": {
-      "vkusvill": 20,
-      "perekrestok": 17,
-      "kuper": 14
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 мл",
+      "source": "fallback"
     },
     "Йогурт": {
-      "vkusvill": 39,
-      "perekrestok": 34,
-      "kuper": 27
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Сыр творожный": {
-      "vkusvill": 36,
-      "perekrestok": 31,
-      "kuper": 25
+      "vkusvill": 56.3,
+      "perekrestok": 45,
+      "kuper": 40.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Сыр твёрдый": {
-      "vkusvill": 78,
-      "perekrestok": 67,
-      "kuper": 54
+      "vkusvill": 112.5,
+      "perekrestok": 90,
+      "kuper": 81,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Пармезан": {
-      "vkusvill": 143,
-      "perekrestok": 123,
-      "kuper": 99
+      "vkusvill": 225,
+      "perekrestok": 180,
+      "kuper": 162,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Масло сливочное": {
-      "vkusvill": 104,
-      "perekrestok": 90,
-      "kuper": 72
+      "vkusvill": 137.5,
+      "perekrestok": 110,
+      "kuper": 99,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Кефир": {
-      "vkusvill": 9,
-      "perekrestok": 8,
-      "kuper": 6
+      "vkusvill": 15,
+      "perekrestok": 12,
+      "kuper": 10.8,
+      "unit": "100 мл",
+      "source": "fallback"
     },
     "Майонез": {
-      "vkusvill": 23,
-      "perekrestok": 20,
-      "kuper": 16
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Сыр фета": {
-      "vkusvill": 91,
-      "perekrestok": 78,
-      "kuper": 63
+      "vkusvill": 125,
+      "perekrestok": 100,
+      "kuper": 90,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Мука": {
-      "vkusvill": 4,
-      "perekrestok": 3,
-      "kuper": 3
+      "vkusvill": 7.5,
+      "perekrestok": 6,
+      "kuper": 5.4,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Овсянка": {
-      "vkusvill": 10,
-      "perekrestok": 9,
-      "kuper": 7
+      "vkusvill": 15,
+      "perekrestok": 12,
+      "kuper": 10.8,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Гречка": {
-      "vkusvill": 13,
-      "perekrestok": 11,
-      "kuper": 9
+      "vkusvill": 18.8,
+      "perekrestok": 15,
+      "kuper": 13.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Макароны": {
-      "vkusvill": 14,
-      "perekrestok": 12,
-      "kuper": 10
+      "vkusvill": 17.5,
+      "perekrestok": 14,
+      "kuper": 12.6,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Рис": {
-      "vkusvill": 13,
-      "perekrestok": 11,
-      "kuper": 9
+      "vkusvill": 17.5,
+      "perekrestok": 14,
+      "kuper": 12.6,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Хлеб": {
       "vkusvill": 10,
-      "perekrestok": 9,
-      "kuper": 7
+      "perekrestok": 8,
+      "kuper": 7.2,
+      "unit": "шт",
+      "source": "fallback"
     },
     "Хлебцы": {
-      "vkusvill": 18,
-      "perekrestok": 16,
-      "kuper": 13
+      "vkusvill": 8.8,
+      "perekrestok": 7,
+      "kuper": 6.3,
+      "unit": "шт",
+      "source": "fallback"
     },
     "Орехи": {
-      "vkusvill": 33,
-      "perekrestok": 28,
-      "kuper": 23
+      "vkusvill": 112.5,
+      "perekrestok": 90,
+      "kuper": 81,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Сухофрукты": {
-      "vkusvill": 33,
-      "perekrestok": 28,
-      "kuper": 23
+      "vkusvill": 87.5,
+      "perekrestok": 70,
+      "kuper": 63,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Мёд": {
-      "vkusvill": 26,
-      "perekrestok": 22,
-      "kuper": 18
+      "vkusvill": 87.5,
+      "perekrestok": 70,
+      "kuper": 63,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Сахар": {
-      "vkusvill": 10,
-      "perekrestok": 9,
-      "kuper": 7
+      "vkusvill": 12.5,
+      "perekrestok": 10,
+      "kuper": 9,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Соль": {
-      "vkusvill": 3,
+      "vkusvill": 2.5,
       "perekrestok": 2,
-      "kuper": 2
+      "kuper": 1.8,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Масло растительное": {
-      "vkusvill": 17,
-      "perekrestok": 15,
-      "kuper": 12
+      "vkusvill": 20,
+      "perekrestok": 16,
+      "kuper": 14.4,
+      "unit": "100 мл",
+      "source": "fallback"
     },
     "Специи": {
-      "vkusvill": 8,
-      "perekrestok": 7,
-      "kuper": 5
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Паста томатная": {
-      "vkusvill": 20,
-      "perekrestok": 17,
-      "kuper": 14
+      "vkusvill": 31.3,
+      "perekrestok": 25,
+      "kuper": 22.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Томаты в собственном соку": {
-      "vkusvill": 21,
-      "perekrestok": 18,
-      "kuper": 14
+      "vkusvill": 25,
+      "perekrestok": 20,
+      "kuper": 18,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Кукуруза консервированная": {
-      "vkusvill": 18,
-      "perekrestok": 16,
-      "kuper": 13
+      "vkusvill": 25,
+      "perekrestok": 20,
+      "kuper": 18,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Горошек консервированный": {
-      "vkusvill": 17,
-      "perekrestok": 15,
-      "kuper": 12
+      "vkusvill": 25,
+      "perekrestok": 20,
+      "kuper": 18,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Кофе": {
-      "vkusvill": 72,
-      "perekrestok": 62,
-      "kuper": 50
+      "vkusvill": 112.5,
+      "perekrestok": 90,
+      "kuper": 81,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Какао": {
-      "vkusvill": 39,
-      "perekrestok": 34,
-      "kuper": 27
+      "vkusvill": 75,
+      "perekrestok": 60,
+      "kuper": 54,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Гранола": {
-      "vkusvill": 46,
-      "perekrestok": 39,
-      "kuper": 32
+      "vkusvill": 75,
+      "perekrestok": 60,
+      "kuper": 54,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Арахисовая паста": {
-      "vkusvill": 52,
-      "perekrestok": 45,
-      "kuper": 36
+      "vkusvill": 125,
+      "perekrestok": 100,
+      "kuper": 90,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Шоколад": {
-      "vkusvill": 65,
-      "perekrestok": 56,
-      "kuper": 45
+      "vkusvill": 150,
+      "perekrestok": 120,
+      "kuper": 108,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Печенье": {
-      "vkusvill": 39,
-      "perekrestok": 34,
-      "kuper": 27
+      "vkusvill": 68.8,
+      "perekrestok": 55,
+      "kuper": 49.5,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Разрыхлитель": {
-      "vkusvill": 16,
-      "perekrestok": 13,
-      "kuper": 11
+      "vkusvill": 37.5,
+      "perekrestok": 30,
+      "kuper": 27,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Лаваш": {
-      "vkusvill": 16,
-      "perekrestok": 13,
-      "kuper": 11
+      "vkusvill": 18.8,
+      "perekrestok": 15,
+      "kuper": 13.5,
+      "unit": "шт",
+      "source": "fallback"
     },
     "Соевый соус": {
-      "vkusvill": 23,
-      "perekrestok": 20,
-      "kuper": 16
+      "vkusvill": 37.5,
+      "perekrestok": 30,
+      "kuper": 27,
+      "unit": "100 мл",
+      "source": "fallback"
     },
     "Корица": {
-      "vkusvill": 12,
-      "perekrestok": 10,
-      "kuper": 8
+      "vkusvill": 50,
+      "perekrestok": 40,
+      "kuper": 36,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Оливки": {
-      "vkusvill": 29,
-      "perekrestok": 25,
-      "kuper": 20
+      "vkusvill": 62.5,
+      "perekrestok": 50,
+      "kuper": 45,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Огурцы солёные": {
-      "vkusvill": 13,
-      "perekrestok": 11,
-      "kuper": 9
+      "vkusvill": 22.5,
+      "perekrestok": 18,
+      "kuper": 16.2,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Нут": {
-      "vkusvill": 16,
-      "perekrestok": 13,
-      "kuper": 11
+      "vkusvill": 25,
+      "perekrestok": 20,
+      "kuper": 18,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Чечевица": {
-      "vkusvill": 14,
-      "perekrestok": 12,
-      "kuper": 10
+      "vkusvill": 22.5,
+      "perekrestok": 18,
+      "kuper": 16.2,
+      "unit": "100 г",
+      "source": "fallback"
     },
     "Уксус": {
-      "vkusvill": 8,
-      "perekrestok": 7,
-      "kuper": 5
+      "vkusvill": 12.5,
+      "perekrestok": 10,
+      "kuper": 9,
+      "unit": "100 мл",
+      "source": "fallback"
     },
     "Перловка": {
-      "vkusvill": 10,
-      "perekrestok": 9,
-      "kuper": 7
+      "vkusvill": 17.5,
+      "perekrestok": 14,
+      "kuper": 12.6,
+      "unit": "100 г",
+      "source": "fallback"
     }
   }
 }

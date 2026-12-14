@@ -40,7 +40,7 @@ input[type=number]{-moz-appearance:textfield}
     }
   }catch(e){}
   const {useState,useEffect,useMemo}=React;
-  const APP_VERSION='1.3.0';
+  const APP_VERSION='1.4.0';
   const RAW_BASE='https://raw.githubusercontent.com/s1mpick/family-menu/main/public/';
 const h=htm.bind(React.createElement);
 
@@ -94,6 +94,10 @@ const pool=(meal,stop,eq=null)=>{const all=DISHES.filter(d=>d.meal===meal);const
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const ingCost=(i,por)=>{const [,q,u,pr]=i;return (u==='шт'?q:q/100)*pr*por};
 const basket=(p,menu)=>{const por=portionsOf(p),k=kOf(p),m={};Object.values(menu).forEach(day=>Object.values(day).forEach(id=>byId(id).ing.forEach(i=>{const [n,q,u]=i;m[n]=m[n]||{n,q:0,u,c:0};m[n].q+=q*por;m[n].c+=ingCost(i,por)*k})));return Object.values(m)};
+// стандартные магазинные фасовки для режима «По целым упаковкам»
+const PACK_SIZE={'Яйца':10,'Молоко':900,'Кефир':900,'Сметана':200,'Творог':200,'Йогурт':200,'Масло сливочное':180,'Гречка':800,'Рис':800,'Макароны':800,'Овсянка':800,'Мука':800,'Сахар':800,'Куриное филе':500,'Фарш':500,'Говядина':500,'Свинина':500,'Индейка':500,'Куриные бёдра':500,'Куриные крылья':500,'Стейк':500};
+const packQty=x=>{const size=PACK_SIZE[x.n];if(!size||x.q<=0)return {q:x.q,c:x.c,packs:0};const packs=Math.max(1,Math.ceil(x.q/size-1e-9));const q=packs*size;return {q,c:x.c*(q/x.q),packs}};
+const packTotal=(p,menu,byPacks=true)=>Math.round(basket(p,menu).filter(x=>!p.home.includes(x.n)).reduce((s,x)=>s+(byPacks?packQty(x).c:x.c),0));
 const totalOf=(p,menu)=>Math.round(basket(p,menu).filter(x=>!p.home.includes(x.n)).reduce((s,x)=>s+x.c,0));
 // недельный бюджет пересчитывается пропорционально числу выбранных дней
 const limit=p=>p.budget==null?null:Math.round(p.budget*p.days.length/7);
@@ -183,16 +187,17 @@ function Recipe({d,p,close}){const por=portionsOf(p);
  <div className="bg-white rounded-2xl p-4 shadow-sm"><div className="font-extrabold mb-2">Ингредиенты на семью</div>${d.ing.map(i=>h`<div key=${i[0]} className="flex justify-between gap-3 py-2 border-b border-stone-100 last:border-0 text-sm"><span>${ING[i[0]]?.[0]||''} ${i[0]}${p.home.includes(i[0])?' 🏠':''}</span><b className="whitespace-nowrap">${fmt(i[1]*por)} ${i[2]}</b></div>`)}</div>
  <div className="space-y-3">${d.steps.map((s,k)=>h`<div key=${k} className="bg-white rounded-2xl p-4 flex gap-3 shadow-sm"><div className="w-8 h-8 shrink-0 rounded-full bg-[#F27A3F] text-white font-extrabold flex items-center justify-center text-sm">${k+1}</div><div className="min-w-0 text-[15px] leading-6"><div>${s[0]}</div>${s[1]&&h`<${Timer} s=${s[1]}/>`}</div></div>`)}</div></div></div>`}
 
-function Cart({p,menu,setMenu,dataVersion}){const [msg,setMsg]=useState('');const k=kOf(p),por=portionsOf(p),store=STORES.find(s=>s[0]===p.stores[0]);const [done,setDone]=useState([]);
+function Cart({p,menu,setMenu,dataVersion}){const [msg,setMsg]=useState('');const [packs,setPacks]=useState(true);const k=kOf(p),por=portionsOf(p),store=STORES.find(s=>s[0]===p.stores[0]);const [done,setDone]=useState([]);
  const list=useMemo(()=>basket(p,menu),[menu,p,dataVersion]);
  const buy=list.filter(x=>!p.home.includes(x.n)),home=list.filter(x=>p.home.includes(x.n));
- const total=Math.round(buy.reduce((s,x)=>s+x.c,0)),saved=Math.round(home.reduce((s,x)=>s+x.c,0));
+ const buyView=buy.map(x=>packs?{...x,...packQty(x)}:{...x,packs:0});
+ const total=Math.round(buyView.reduce((s,x)=>s+x.c,0)),saved=Math.round(home.reduce((s,x)=>s+x.c,0));
  const lim=limit(p),over=lim!=null&&total>lim;
- const cheaper=async()=>{const m=await api.cheapen(p,menu);setMenu(m);setMsg(totalOf(p,m)>lim?'Дешевле подобрать не удалось: поднимите бюджет или уберите часть стоп-листа.':'Заменили дорогие блюда на более бюджетные.')};
- const row=(x,h0)=>h`<button key=${x.n} disabled=${h0} onClick=${()=>setDone(done.includes(x.n)?done.filter(y=>y!==x.n):[...done,x.n])} className="w-full bg-white rounded-2xl p-3 flex items-center gap-3 text-left"><span className=${`w-6 h-6 rounded-lg flex items-center justify-center shrink-0 ${h0||done.includes(x.n)?'bg-[#F27A3F] text-white':'border-2 border-stone-300'}`}>${(h0||done.includes(x.n))&&h`<${Ic} n="check" s=${14}/>`}</span><span className=${`flex-1 ${h0||done.includes(x.n)?'line-through text-stone-400':''}`}>${ING[x.n]?.[0] || '🛒'} ${x.n} · ${fmt(x.q)} ${x.u}</span><b className=${h0?'text-stone-400 line-through':''}>${Math.round(x.c)} ₽</b></button>`;
- return h`<div className="p-4 pb-6 space-y-3"><div className="rounded-3xl bg-[#F27A3F] text-white p-5 shadow-md"><div className="text-sm opacity-90">${store[2]} ${store[1]} · итого</div><div className="text-4xl font-extrabold">${total} ₽</div>${saved>0&&h`<div className="text-sm mt-1">Уже дома на ${saved} ₽ — вычли из списка</div>`}</div>
+ const cheaper=async()=>{const m=await api.cheapen(p,menu);setMenu(m);setMsg(packTotal(p,m,packs)>lim?'Дешевле подобрать не удалось: поднимите бюджет или уберите часть стоп-листа.':'Заменили дорогие блюда на более бюджетные.')};
+ const row=(x,h0)=>h`<button key=${x.n} disabled=${h0} onClick=${()=>setDone(done.includes(x.n)?done.filter(y=>y!==x.n):[...done,x.n])} className="w-full bg-white rounded-2xl p-3 flex items-center gap-3 text-left"><span className=${`w-6 h-6 rounded-lg flex items-center justify-center shrink-0 ${h0||done.includes(x.n)?'bg-[#F27A3F] text-white':'border-2 border-stone-300'}`}>${(h0||done.includes(x.n))&&h`<${Ic} n="check" s=${14}/>`}</span><span className=${`flex-1 ${h0||done.includes(x.n)?'line-through text-stone-400':''}`}>${ING[x.n]?.[0] || '🛒'} ${x.n} · ${fmt(x.q)} ${x.u}${x.packs?` · ${x.packs} уп. по ${PACK_SIZE[x.n]} ${x.u}`:''}</span><b className=${h0?'text-stone-400 line-through':''}>${Math.round(x.c)} ₽</b></button>`;
+ return h`<div className="p-4 pb-6 space-y-3"><div className="rounded-3xl bg-[#F27A3F] text-white p-5 shadow-md"><div className="text-sm opacity-90">${store[2]} ${store[1]} · итого</div><div className="text-4xl font-extrabold">${total} ₽</div>${saved>0&&h`<div className="text-sm mt-1">Уже дома на ${saved} ₽ — вычли из списка</div>`}<button onClick=${()=>setPacks(v=>!v)} aria-pressed=${packs} className="mt-3 w-full flex items-center justify-between gap-3 rounded-2xl bg-white/15 px-3 py-2.5 text-left active:scale-[.99] transition"><span className="text-sm font-bold">Считать по целым упаковкам</span><span className=${`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-extrabold ${packs?'bg-white text-[#C8501A]':'bg-black/15 text-white'}`}>${packs?'Вкл':'Выкл'}</span></button></div>
  ${lim!=null&&h`<div className="bg-white rounded-3xl p-4"><div className="flex justify-between text-sm font-extrabold"><span>Корзина ${total} ₽</span><span>Бюджет ${lim} ₽</span></div><div className="h-4 rounded-full bg-stone-200 mt-2 overflow-hidden"><div className=${`h-full rounded-full transition-all duration-500 ${over?'bg-red-500':'bg-emerald-500'}`} style=${{width:Math.min(100,total/lim*100)+'%'}}></div></div>${p.days.length<7&&h`<div className="text-xs text-stone-500 mt-1">Недельный бюджет ${p.budget} ₽ пересчитан на ${p.days.length} дн.</div>`}${over?h`<div className="mt-3 flex items-center gap-3"><div className="flex-1 text-sm text-red-600 font-bold">⚠ Превышение на ${total-lim} ₽</div><button onClick=${cheaper} className="px-4 py-2 rounded-2xl bg-[#F27A3F] text-white font-extrabold text-sm active:scale-95">Подешевле</button></div>`:h`<div className="mt-3 text-sm font-bold text-emerald-600">✅ Укладываетесь, остаётся ${lim-total} ₽</div>`}${msg&&h`<div className="text-xs text-stone-500 mt-2">${msg}</div>`}</div>`}
- ${buy.map(x=>row(x,false))}${home.length>0&&h`<div className="text-sm font-bold text-stone-500 pt-2">🏠 Уже есть дома</div>`}${home.map(x=>row(x,true))}</div>`}
+ ${buyView.map(x=>row(x,false))}${home.length>0&&h`<div className="text-sm font-bold text-stone-500 pt-2">🏠 Уже есть дома</div>`}${home.map(x=>row(x,true))}</div>`}
 
 function Home({p,menu,setMenu,onEdit,dataVersion}){const [day,setDay]=useState(p.days[0]);const [tab,setTab]=useState('menu');const [rec,setRec]=useState(null);const k=kOf(p);const [otaStatus,setOtaStatus]=useState('');
  const updateApp=async()=>{

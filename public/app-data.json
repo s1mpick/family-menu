@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:21:33.246Z",
+  "generatedAt": "2026-12-14T21:10:02.569Z",
   "count": 180,
   "recipes": [
     {
@@ -4187,625 +4187,625 @@
   ],
   "prices": {
     "Помидоры": {
-      "vkusvill": 43.8,
-      "perekrestok": 35,
-      "kuper": 31.5,
+      "vkusvill": 47.5,
+      "perekrestok": 38,
+      "kuper": 34.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Огурцы": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
+      "vkusvill": 37.5,
+      "perekrestok": 30,
+      "kuper": 27,
       "unit": "100 г",
       "source": "fallback"
     },
     "Свёкла": {
-      "vkusvill": 10,
-      "perekrestok": 8,
-      "kuper": 7.2,
+      "vkusvill": 11.8,
+      "perekrestok": 9.4,
+      "kuper": 8.5,
       "unit": "100 г",
       "source": "fallback"
     },
     "Капуста": {
-      "vkusvill": 11.3,
-      "perekrestok": 9,
-      "kuper": 8.1,
+      "vkusvill": 13.3,
+      "perekrestok": 10.6,
+      "kuper": 9.5,
       "unit": "100 г",
       "source": "fallback"
     },
     "Картофель": {
-      "vkusvill": 12.5,
-      "perekrestok": 10,
-      "kuper": 9,
+      "vkusvill": 14.8,
+      "perekrestok": 11.8,
+      "kuper": 10.6,
       "unit": "100 г",
       "source": "fallback"
     },
     "Лук": {
-      "vkusvill": 7.5,
-      "perekrestok": 6,
-      "kuper": 5.4,
+      "vkusvill": 8.9,
+      "perekrestok": 7.1,
+      "kuper": 6.4,
       "unit": "100 г",
       "source": "fallback"
     },
     "Морковь": {
-      "vkusvill": 8.8,
-      "perekrestok": 7,
-      "kuper": 6.3,
+      "vkusvill": 10.4,
+      "perekrestok": 8.3,
+      "kuper": 7.5,
       "unit": "100 г",
       "source": "fallback"
     },
     "Бананы": {
-      "vkusvill": 17.5,
-      "perekrestok": 14,
-      "kuper": 12.6,
+      "vkusvill": 20.6,
+      "perekrestok": 16.5,
+      "kuper": 14.9,
       "unit": "100 г",
       "source": "fallback"
     },
     "Яблоки": {
-      "vkusvill": 22.5,
-      "perekrestok": 18,
-      "kuper": 16.2,
+      "vkusvill": 26.5,
+      "perekrestok": 21.2,
+      "kuper": 19.1,
       "unit": "100 г",
       "source": "fallback"
     },
     "Ягоды": {
-      "vkusvill": 75,
-      "perekrestok": 60,
-      "kuper": 54,
+      "vkusvill": 88.5,
+      "perekrestok": 70.8,
+      "kuper": 63.7,
       "unit": "100 г",
       "source": "fallback"
     },
     "Кабачки": {
-      "vkusvill": 18.8,
-      "perekrestok": 15,
-      "kuper": 13.5,
+      "vkusvill": 22.1,
+      "perekrestok": 17.7,
+      "kuper": 15.9,
       "unit": "100 г",
       "source": "fallback"
     },
     "Брокколи": {
-      "vkusvill": 43.8,
-      "perekrestok": 35,
-      "kuper": 31.5,
+      "vkusvill": 51.6,
+      "perekrestok": 41.3,
+      "kuper": 37.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Грибы": {
-      "vkusvill": 68.8,
-      "perekrestok": 55,
-      "kuper": 49.5,
+      "vkusvill": 81.1,
+      "perekrestok": 64.9,
+      "kuper": 58.4,
       "unit": "100 г",
       "source": "fallback"
     },
     "Перец болгарский": {
-      "vkusvill": 43.8,
-      "perekrestok": 35,
-      "kuper": 31.5,
+      "vkusvill": 51.6,
+      "perekrestok": 41.3,
+      "kuper": 37.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Баклажан": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
+      "vkusvill": 36.9,
+      "perekrestok": 29.5,
+      "kuper": 26.6,
       "unit": "100 г",
       "source": "fallback"
     },
     "Чеснок": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
+      "vkusvill": 36.9,
+      "perekrestok": 29.5,
+      "kuper": 26.6,
       "unit": "100 г",
       "source": "fallback"
     },
     "Лимон": {
-      "vkusvill": 22.5,
-      "perekrestok": 18,
-      "kuper": 16.2,
+      "vkusvill": 26.5,
+      "perekrestok": 21.2,
+      "kuper": 19.1,
       "unit": "100 г",
       "source": "fallback"
     },
     "Авокадо": {
-      "vkusvill": 75,
-      "perekrestok": 60,
-      "kuper": 54,
+      "vkusvill": 88.5,
+      "perekrestok": 70.8,
+      "kuper": 63.7,
       "unit": "100 г",
       "source": "fallback"
     },
     "Зелень": {
-      "vkusvill": 50,
-      "perekrestok": 40,
-      "kuper": 36,
+      "vkusvill": 59,
+      "perekrestok": 47.2,
+      "kuper": 42.5,
       "unit": "100 г",
       "source": "fallback"
     },
     "Салат листовой": {
-      "vkusvill": 62.5,
-      "perekrestok": 50,
-      "kuper": 45,
+      "vkusvill": 73.8,
+      "perekrestok": 59,
+      "kuper": 53.1,
       "unit": "100 г",
       "source": "fallback"
     },
     "Тыква": {
-      "vkusvill": 12.5,
-      "perekrestok": 10,
-      "kuper": 9,
+      "vkusvill": 14.8,
+      "perekrestok": 11.8,
+      "kuper": 10.6,
       "unit": "100 г",
       "source": "fallback"
     },
     "Горошек зелёный": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
+      "vkusvill": 36.9,
+      "perekrestok": 29.5,
+      "kuper": 26.6,
       "unit": "100 г",
       "source": "fallback"
     },
     "Редис": {
-      "vkusvill": 25,
-      "perekrestok": 20,
-      "kuper": 18,
+      "vkusvill": 29.5,
+      "perekrestok": 23.6,
+      "kuper": 21.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Апельсин": {
-      "vkusvill": 18.8,
-      "perekrestok": 15,
-      "kuper": 13.5,
+      "vkusvill": 22.1,
+      "perekrestok": 17.7,
+      "kuper": 15.9,
       "unit": "100 г",
       "source": "fallback"
     },
     "Груша": {
-      "vkusvill": 25,
-      "perekrestok": 20,
-      "kuper": 18,
+      "vkusvill": 29.5,
+      "perekrestok": 23.6,
+      "kuper": 21.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Виноград": {
-      "vkusvill": 37.5,
-      "perekrestok": 30,
-      "kuper": 27,
+      "vkusvill": 44.3,
+      "perekrestok": 35.4,
+      "kuper": 31.9,
       "unit": "100 г",
       "source": "fallback"
     },
     "Шпинат": {
-      "vkusvill": 75,
-      "perekrestok": 60,
-      "kuper": 54,
+      "vkusvill": 88.5,
+      "perekrestok": 70.8,
+      "kuper": 63.7,
       "unit": "100 г",
       "source": "fallback"
     },
     "Говядина": {
-      "vkusvill": 106.3,
-      "perekrestok": 85,
-      "kuper": 76.5,
+      "vkusvill": 118.8,
+      "perekrestok": 95,
+      "kuper": 85.5,
       "unit": "100 г",
       "source": "fallback"
     },
     "Куриное филе": {
-      "vkusvill": 52.5,
-      "perekrestok": 42,
-      "kuper": 37.8,
+      "vkusvill": 60,
+      "perekrestok": 48,
+      "kuper": 43.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Свинина": {
-      "vkusvill": 68.8,
-      "perekrestok": 55,
-      "kuper": 49.5,
+      "vkusvill": 72.5,
+      "perekrestok": 58,
+      "kuper": 52.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Фарш": {
-      "vkusvill": 68.8,
-      "perekrestok": 55,
-      "kuper": 49.5,
+      "vkusvill": 77.5,
+      "perekrestok": 62,
+      "kuper": 55.8,
       "unit": "100 г",
       "source": "fallback"
     },
     "Куриные бёдра": {
-      "vkusvill": 37.5,
-      "perekrestok": 30,
-      "kuper": 27,
+      "vkusvill": 44.3,
+      "perekrestok": 35.4,
+      "kuper": 31.9,
       "unit": "100 г",
       "source": "fallback"
     },
     "Куриные крылья": {
-      "vkusvill": 43.8,
-      "perekrestok": 35,
-      "kuper": 31.5,
+      "vkusvill": 51.6,
+      "perekrestok": 41.3,
+      "kuper": 37.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Индейка": {
-      "vkusvill": 68.8,
-      "perekrestok": 55,
-      "kuper": 49.5,
+      "vkusvill": 81.1,
+      "perekrestok": 64.9,
+      "kuper": 58.4,
       "unit": "100 г",
       "source": "fallback"
     },
     "Стейк": {
-      "vkusvill": 150,
-      "perekrestok": 120,
-      "kuper": 108,
+      "vkusvill": 177,
+      "perekrestok": 141.6,
+      "kuper": 127.4,
       "unit": "100 г",
       "source": "fallback"
     },
     "Рыба": {
-      "vkusvill": 112.5,
-      "perekrestok": 90,
-      "kuper": 81,
+      "vkusvill": 122.5,
+      "perekrestok": 98,
+      "kuper": 88.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Лосось": {
-      "vkusvill": 187.5,
-      "perekrestok": 150,
-      "kuper": 135,
+      "vkusvill": 206.3,
+      "perekrestok": 165,
+      "kuper": 148.5,
       "unit": "100 г",
       "source": "fallback"
     },
     "Тунец консервированный": {
-      "vkusvill": 125,
-      "perekrestok": 100,
-      "kuper": 90,
+      "vkusvill": 147.5,
+      "perekrestok": 118,
+      "kuper": 106.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Креветки": {
-      "vkusvill": 187.5,
-      "perekrestok": 150,
-      "kuper": 135,
+      "vkusvill": 221.3,
+      "perekrestok": 177,
+      "kuper": 159.3,
       "unit": "100 г",
       "source": "fallback"
     },
     "Бекон": {
-      "vkusvill": 112.5,
-      "perekrestok": 90,
-      "kuper": 81,
+      "vkusvill": 132.8,
+      "perekrestok": 106.2,
+      "kuper": 95.6,
       "unit": "100 г",
       "source": "fallback"
     },
     "Сосиски": {
-      "vkusvill": 56.3,
-      "perekrestok": 45,
-      "kuper": 40.5,
+      "vkusvill": 66.4,
+      "perekrestok": 53.1,
+      "kuper": 47.8,
       "unit": "100 г",
       "source": "fallback"
     },
     "Ветчина": {
-      "vkusvill": 87.5,
-      "perekrestok": 70,
-      "kuper": 63,
+      "vkusvill": 103.3,
+      "perekrestok": 82.6,
+      "kuper": 74.3,
       "unit": "100 г",
       "source": "fallback"
     },
     "Творог": {
-      "vkusvill": 56.3,
-      "perekrestok": 45,
-      "kuper": 40.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Яйца": {
-      "vkusvill": 16.3,
-      "perekrestok": 13,
-      "kuper": 11.7,
-      "unit": "шт",
-      "source": "fallback"
-    },
-    "Сметана": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Молоко": {
-      "vkusvill": 12.5,
-      "perekrestok": 10,
-      "kuper": 9,
-      "unit": "100 мл",
-      "source": "fallback"
-    },
-    "Сливки": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
-      "unit": "100 мл",
-      "source": "fallback"
-    },
-    "Йогурт": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Сыр творожный": {
-      "vkusvill": 56.3,
-      "perekrestok": 45,
-      "kuper": 40.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Сыр твёрдый": {
-      "vkusvill": 112.5,
-      "perekrestok": 90,
-      "kuper": 81,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Пармезан": {
-      "vkusvill": 225,
-      "perekrestok": 180,
-      "kuper": 162,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Масло сливочное": {
-      "vkusvill": 137.5,
-      "perekrestok": 110,
-      "kuper": 99,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Кефир": {
-      "vkusvill": 15,
-      "perekrestok": 12,
-      "kuper": 10.8,
-      "unit": "100 мл",
-      "source": "fallback"
-    },
-    "Майонез": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Сыр фета": {
-      "vkusvill": 125,
-      "perekrestok": 100,
-      "kuper": 90,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Мука": {
-      "vkusvill": 7.5,
-      "perekrestok": 6,
-      "kuper": 5.4,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Овсянка": {
-      "vkusvill": 15,
-      "perekrestok": 12,
-      "kuper": 10.8,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Гречка": {
-      "vkusvill": 18.8,
-      "perekrestok": 15,
-      "kuper": 13.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Макароны": {
-      "vkusvill": 17.5,
-      "perekrestok": 14,
-      "kuper": 12.6,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Рис": {
-      "vkusvill": 17.5,
-      "perekrestok": 14,
-      "kuper": 12.6,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Хлеб": {
-      "vkusvill": 10,
-      "perekrestok": 8,
-      "kuper": 7.2,
-      "unit": "шт",
-      "source": "fallback"
-    },
-    "Хлебцы": {
-      "vkusvill": 8.8,
-      "perekrestok": 7,
-      "kuper": 6.3,
-      "unit": "шт",
-      "source": "fallback"
-    },
-    "Орехи": {
-      "vkusvill": 112.5,
-      "perekrestok": 90,
-      "kuper": 81,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Сухофрукты": {
-      "vkusvill": 87.5,
-      "perekrestok": 70,
-      "kuper": 63,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Мёд": {
-      "vkusvill": 87.5,
-      "perekrestok": 70,
-      "kuper": 63,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Сахар": {
-      "vkusvill": 12.5,
-      "perekrestok": 10,
-      "kuper": 9,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Соль": {
-      "vkusvill": 2.5,
-      "perekrestok": 2,
-      "kuper": 1.8,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Масло растительное": {
-      "vkusvill": 20,
-      "perekrestok": 16,
-      "kuper": 14.4,
-      "unit": "100 мл",
-      "source": "fallback"
-    },
-    "Специи": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Паста томатная": {
-      "vkusvill": 31.3,
-      "perekrestok": 25,
-      "kuper": 22.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Томаты в собственном соку": {
-      "vkusvill": 25,
-      "perekrestok": 20,
-      "kuper": 18,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Кукуруза консервированная": {
-      "vkusvill": 25,
-      "perekrestok": 20,
-      "kuper": 18,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Горошек консервированный": {
-      "vkusvill": 25,
-      "perekrestok": 20,
-      "kuper": 18,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Кофе": {
-      "vkusvill": 112.5,
-      "perekrestok": 90,
-      "kuper": 81,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Какао": {
-      "vkusvill": 75,
-      "perekrestok": 60,
-      "kuper": 54,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Гранола": {
-      "vkusvill": 75,
-      "perekrestok": 60,
-      "kuper": 54,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Арахисовая паста": {
-      "vkusvill": 125,
-      "perekrestok": 100,
-      "kuper": 90,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Шоколад": {
-      "vkusvill": 150,
-      "perekrestok": 120,
-      "kuper": 108,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Печенье": {
-      "vkusvill": 68.8,
-      "perekrestok": 55,
-      "kuper": 49.5,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Разрыхлитель": {
-      "vkusvill": 37.5,
-      "perekrestok": 30,
-      "kuper": 27,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Лаваш": {
-      "vkusvill": 18.8,
-      "perekrestok": 15,
-      "kuper": 13.5,
-      "unit": "шт",
-      "source": "fallback"
-    },
-    "Соевый соус": {
-      "vkusvill": 37.5,
-      "perekrestok": 30,
-      "kuper": 27,
-      "unit": "100 мл",
-      "source": "fallback"
-    },
-    "Корица": {
-      "vkusvill": 50,
-      "perekrestok": 40,
-      "kuper": 36,
-      "unit": "100 г",
-      "source": "fallback"
-    },
-    "Оливки": {
       "vkusvill": 62.5,
       "perekrestok": 50,
       "kuper": 45,
       "unit": "100 г",
       "source": "fallback"
     },
+    "Яйца": {
+      "vkusvill": 17.5,
+      "perekrestok": 14,
+      "kuper": 12.6,
+      "unit": "шт",
+      "source": "fallback"
+    },
+    "Сметана": {
+      "vkusvill": 40,
+      "perekrestok": 32,
+      "kuper": 28.8,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Молоко": {
+      "vkusvill": 13.8,
+      "perekrestok": 11,
+      "kuper": 9.9,
+      "unit": "100 мл",
+      "source": "fallback"
+    },
+    "Сливки": {
+      "vkusvill": 37.5,
+      "perekrestok": 30,
+      "kuper": 27,
+      "unit": "100 мл",
+      "source": "fallback"
+    },
+    "Йогурт": {
+      "vkusvill": 36.9,
+      "perekrestok": 29.5,
+      "kuper": 26.6,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Сыр творожный": {
+      "vkusvill": 66.4,
+      "perekrestok": 53.1,
+      "kuper": 47.8,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Сыр твёрдый": {
+      "vkusvill": 118.8,
+      "perekrestok": 95,
+      "kuper": 85.5,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Пармезан": {
+      "vkusvill": 265.5,
+      "perekrestok": 212.4,
+      "kuper": 191.2,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Масло сливочное": {
+      "vkusvill": 156.3,
+      "perekrestok": 125,
+      "kuper": 112.5,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Кефир": {
+      "vkusvill": 17.8,
+      "perekrestok": 14.2,
+      "kuper": 12.8,
+      "unit": "100 мл",
+      "source": "fallback"
+    },
+    "Майонез": {
+      "vkusvill": 36.9,
+      "perekrestok": 29.5,
+      "kuper": 26.6,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Сыр фета": {
+      "vkusvill": 147.5,
+      "perekrestok": 118,
+      "kuper": 106.2,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Мука": {
+      "vkusvill": 8.9,
+      "perekrestok": 7.1,
+      "kuper": 6.4,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Овсянка": {
+      "vkusvill": 17.8,
+      "perekrestok": 14.2,
+      "kuper": 12.8,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Гречка": {
+      "vkusvill": 20,
+      "perekrestok": 16,
+      "kuper": 14.4,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Макароны": {
+      "vkusvill": 18.8,
+      "perekrestok": 15,
+      "kuper": 13.5,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Рис": {
+      "vkusvill": 18.8,
+      "perekrestok": 15,
+      "kuper": 13.5,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Хлеб": {
+      "vkusvill": 11.8,
+      "perekrestok": 9.4,
+      "kuper": 8.5,
+      "unit": "шт",
+      "source": "fallback"
+    },
+    "Хлебцы": {
+      "vkusvill": 10.4,
+      "perekrestok": 8.3,
+      "kuper": 7.5,
+      "unit": "шт",
+      "source": "fallback"
+    },
+    "Орехи": {
+      "vkusvill": 132.8,
+      "perekrestok": 106.2,
+      "kuper": 95.6,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Сухофрукты": {
+      "vkusvill": 103.3,
+      "perekrestok": 82.6,
+      "kuper": 74.3,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Мёд": {
+      "vkusvill": 103.3,
+      "perekrestok": 82.6,
+      "kuper": 74.3,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Сахар": {
+      "vkusvill": 14.8,
+      "perekrestok": 11.8,
+      "kuper": 10.6,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Соль": {
+      "vkusvill": 3,
+      "perekrestok": 2.4,
+      "kuper": 2.2,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Масло растительное": {
+      "vkusvill": 23.6,
+      "perekrestok": 18.9,
+      "kuper": 17,
+      "unit": "100 мл",
+      "source": "fallback"
+    },
+    "Специи": {
+      "vkusvill": 36.9,
+      "perekrestok": 29.5,
+      "kuper": 26.6,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Паста томатная": {
+      "vkusvill": 36.9,
+      "perekrestok": 29.5,
+      "kuper": 26.6,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Томаты в собственном соку": {
+      "vkusvill": 29.5,
+      "perekrestok": 23.6,
+      "kuper": 21.2,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Кукуруза консервированная": {
+      "vkusvill": 29.5,
+      "perekrestok": 23.6,
+      "kuper": 21.2,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Горошек консервированный": {
+      "vkusvill": 29.5,
+      "perekrestok": 23.6,
+      "kuper": 21.2,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Кофе": {
+      "vkusvill": 132.8,
+      "perekrestok": 106.2,
+      "kuper": 95.6,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Какао": {
+      "vkusvill": 88.5,
+      "perekrestok": 70.8,
+      "kuper": 63.7,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Гранола": {
+      "vkusvill": 88.5,
+      "perekrestok": 70.8,
+      "kuper": 63.7,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Арахисовая паста": {
+      "vkusvill": 147.5,
+      "perekrestok": 118,
+      "kuper": 106.2,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Шоколад": {
+      "vkusvill": 177,
+      "perekrestok": 141.6,
+      "kuper": 127.4,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Печенье": {
+      "vkusvill": 81.1,
+      "perekrestok": 64.9,
+      "kuper": 58.4,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Разрыхлитель": {
+      "vkusvill": 44.3,
+      "perekrestok": 35.4,
+      "kuper": 31.9,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Лаваш": {
+      "vkusvill": 22.1,
+      "perekrestok": 17.7,
+      "kuper": 15.9,
+      "unit": "шт",
+      "source": "fallback"
+    },
+    "Соевый соус": {
+      "vkusvill": 44.3,
+      "perekrestok": 35.4,
+      "kuper": 31.9,
+      "unit": "100 мл",
+      "source": "fallback"
+    },
+    "Корица": {
+      "vkusvill": 59,
+      "perekrestok": 47.2,
+      "kuper": 42.5,
+      "unit": "100 г",
+      "source": "fallback"
+    },
+    "Оливки": {
+      "vkusvill": 73.8,
+      "perekrestok": 59,
+      "kuper": 53.1,
+      "unit": "100 г",
+      "source": "fallback"
+    },
     "Огурцы солёные": {
-      "vkusvill": 22.5,
-      "perekrestok": 18,
-      "kuper": 16.2,
+      "vkusvill": 26.5,
+      "perekrestok": 21.2,
+      "kuper": 19.1,
       "unit": "100 г",
       "source": "fallback"
     },
     "Нут": {
-      "vkusvill": 25,
-      "perekrestok": 20,
-      "kuper": 18,
+      "vkusvill": 29.5,
+      "perekrestok": 23.6,
+      "kuper": 21.2,
       "unit": "100 г",
       "source": "fallback"
     },
     "Чечевица": {
-      "vkusvill": 22.5,
-      "perekrestok": 18,
-      "kuper": 16.2,
+      "vkusvill": 26.5,
+      "perekrestok": 21.2,
+      "kuper": 19.1,
       "unit": "100 г",
       "source": "fallback"
     },
     "Уксус": {
-      "vkusvill": 12.5,
-      "perekrestok": 10,
-      "kuper": 9,
+      "vkusvill": 14.8,
+      "perekrestok": 11.8,
+      "kuper": 10.6,
       "unit": "100 мл",
       "source": "fallback"
     },
     "Перловка": {
-      "vkusvill": 17.5,
-      "perekrestok": 14,
-      "kuper": 12.6,
+      "vkusvill": 20.6,
+      "perekrestok": 16.5,
+      "kuper": 14.9,
       "unit": "100 г",
       "source": "fallback"
     }
@@ -4822,25 +4822,25 @@
           "Овсянка",
           80,
           "г",
-          12
+          14.2
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -4869,25 +4869,25 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -4916,25 +4916,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -4964,19 +4964,19 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -5003,19 +5003,19 @@
           "Гречка",
           80,
           "г",
-          15
+          16
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -5044,31 +5044,31 @@
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ],
         [
           "Разрыхлитель",
           12,
           "г",
-          30
+          35.4
         ]
       ],
       "steps": [
@@ -5097,25 +5097,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Авокадо",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -5144,25 +5144,25 @@
           "Овсянка",
           80,
           "г",
-          12
+          14.2
         ],
         [
           "Сухофрукты",
           80,
           "г",
-          70
+          82.6
         ],
         [
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ]
       ],
       "steps": [
@@ -5191,31 +5191,31 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -5247,31 +5247,31 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -5300,25 +5300,25 @@
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Овсянка",
           80,
           "г",
-          12
+          14.2
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -5347,19 +5347,19 @@
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Гранола",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ]
       ],
       "steps": [
@@ -5386,19 +5386,19 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Арахисовая паста",
           80,
           "г",
-          100
+          118
         ],
         [
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ]
       ],
       "steps": [
@@ -5427,37 +5427,37 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Перец болгарский",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -5489,31 +5489,31 @@
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Тыква",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -5545,25 +5545,25 @@
           "Кукуруза консервированная",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ]
       ],
       "steps": [
@@ -5592,37 +5592,37 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -5654,31 +5654,31 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Шпинат",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ]
       ],
       "steps": [
@@ -5711,25 +5711,25 @@
           "Овсянка",
           80,
           "г",
-          12
+          14.2
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ]
       ],
       "steps": [
@@ -5758,31 +5758,31 @@
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Апельсин",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Виноград",
           80,
           "г",
-          30
+          35.4
         ],
         [
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -5809,37 +5809,37 @@
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ],
         [
           "Разрыхлитель",
           12,
           "г",
-          30
+          35.4
         ]
       ],
       "steps": [
@@ -5869,31 +5869,31 @@
           "Какао",
           12,
           "г",
-          60
+          70.8
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ],
         [
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Сыр творожный",
           80,
           "г",
-          45
+          53.1
         ]
       ],
       "steps": [
@@ -5923,31 +5923,31 @@
           "Лаваш",
           1,
           "шт",
-          15
+          17.7
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -5979,19 +5979,19 @@
           "Гранола",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Кефир",
           30,
           "мл",
-          12
+          14.2
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ]
       ],
       "steps": [
@@ -6018,37 +6018,37 @@
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -6080,37 +6080,37 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -6142,31 +6142,31 @@
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -6198,43 +6198,43 @@
           "Свёкла",
           80,
           "г",
-          8
+          9.4
         ],
         [
           "Капуста",
           80,
           "г",
-          9
+          10.6
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -6269,31 +6269,31 @@
           "Рыба",
           80,
           "г",
-          90
+          98
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -6322,31 +6322,31 @@
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Томаты в собственном соку",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -6375,25 +6375,25 @@
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Гречка",
           80,
           "г",
-          15
+          16
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -6422,37 +6422,37 @@
           "Кабачки",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Баклажан",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Перец болгарский",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ]
       ],
       "steps": [
@@ -6484,31 +6484,31 @@
           "Тунец консервированный",
           80,
           "г",
-          100
+          118
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Салат листовой",
           80,
           "г",
-          50
+          59
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -6535,37 +6535,37 @@
           "Капуста",
           80,
           "г",
-          9
+          10.6
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -6597,43 +6597,43 @@
           "Огурцы солёные",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Перловка",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -6665,37 +6665,37 @@
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ]
       ],
       "steps": [
@@ -6727,25 +6727,25 @@
           "Гречка",
           80,
           "г",
-          15
+          16
         ],
         [
           "Грибы",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -6774,31 +6774,31 @@
           "Тыква",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -6831,31 +6831,31 @@
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Бекон",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ]
       ],
       "steps": [
@@ -6887,31 +6887,31 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -6943,37 +6943,37 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Салат листовой",
           80,
           "г",
-          50
+          59
         ],
         [
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7005,43 +7005,43 @@
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Перец болгарский",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сыр фета",
           80,
           "г",
-          100
+          118
         ],
         [
           "Оливки",
           12,
           "г",
-          50
+          59
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -7068,31 +7068,31 @@
           "Свинина",
           80,
           "г",
-          55
+          58
         ],
         [
           "Капуста",
           80,
           "г",
-          9
+          10.6
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Паста томатная",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7124,31 +7124,31 @@
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Горошек зелёный",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ]
       ],
       "steps": [
@@ -7180,31 +7180,31 @@
           "Чечевица",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7236,31 +7236,31 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Грибы",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ]
       ],
       "steps": [
@@ -7292,37 +7292,37 @@
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Горошек консервированный",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Огурцы солёные",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7354,31 +7354,31 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7410,43 +7410,43 @@
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Паста томатная",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -7478,49 +7478,49 @@
           "Сосиски",
           80,
           "г",
-          45
+          53.1
         ],
         [
           "Огурцы солёные",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Томаты в собственном соку",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Оливки",
           12,
           "г",
-          50
+          59
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -7555,25 +7555,25 @@
           "Куриные крылья",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7602,31 +7602,31 @@
           "Рыба",
           80,
           "г",
-          90
+          98
         ],
         [
           "Брокколи",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Кабачки",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -7655,31 +7655,31 @@
           "Стейк",
           80,
           "г",
-          120
+          141.6
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7711,25 +7711,25 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -7758,25 +7758,25 @@
           "Лосось",
           80,
           "г",
-          150
+          165
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -7808,31 +7808,31 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ],
         [
           "Пармезан",
           80,
           "г",
-          180
+          212.4
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7864,31 +7864,31 @@
           "Тыква",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -7921,25 +7921,25 @@
           "Свинина",
           80,
           "г",
-          55
+          58
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -7971,31 +7971,31 @@
           "Кабачки",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -8027,31 +8027,31 @@
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ]
       ],
       "steps": [
@@ -8083,31 +8083,31 @@
           "Индейка",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Кабачки",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Перец болгарский",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -8136,31 +8136,31 @@
           "Креветки",
           80,
           "г",
-          150
+          177
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ]
       ],
       "steps": [
@@ -8192,25 +8192,25 @@
           "Свинина",
           80,
           "г",
-          55
+          58
         ],
         [
           "Гречка",
           80,
           "г",
-          15
+          16
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -8239,31 +8239,31 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Соевый соус",
           30,
           "мл",
-          30
+          35.4
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -8295,31 +8295,31 @@
           "Рыба",
           80,
           "г",
-          90
+          98
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -8351,37 +8351,37 @@
           "Перец болгарский",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Паста томатная",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -8413,31 +8413,31 @@
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -8469,25 +8469,25 @@
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Грибы",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ],
         [
           "Пармезан",
           80,
           "г",
-          180
+          212.4
         ]
       ],
       "steps": [
@@ -8519,31 +8519,31 @@
           "Куриные бёдра",
           80,
           "г",
-          30
+          35.4
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -8575,31 +8575,31 @@
           "Баклажан",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -8631,31 +8631,31 @@
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Перец болгарский",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Томаты в собственном соку",
           80,
           "г",
-          20
+          23.6
         ]
       ],
       "steps": [
@@ -8687,31 +8687,31 @@
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Креветки",
           80,
           "г",
-          150
+          177
         ],
         [
           "Горошек зелёный",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ]
       ],
       "steps": [
@@ -8743,31 +8743,31 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Груша",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -8799,31 +8799,31 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Брокколи",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Соевый соус",
           30,
           "мл",
-          30
+          35.4
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -8855,31 +8855,31 @@
           "Свинина",
           80,
           "г",
-          55
+          58
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Уксус",
           30,
           "мл",
-          10
+          11.8
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -8911,13 +8911,13 @@
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Арахисовая паста",
           80,
           "г",
-          100
+          118
         ]
       ],
       "steps": [
@@ -8941,25 +8941,25 @@
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -8988,13 +8988,13 @@
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Сухофрукты",
           80,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -9018,31 +9018,31 @@
           "Нут",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -9071,13 +9071,13 @@
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Гранола",
           80,
           "г",
-          60
+          70.8
         ]
       ],
       "steps": [
@@ -9101,19 +9101,19 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Арахисовая паста",
           80,
           "г",
-          100
+          118
         ],
         [
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ]
       ],
       "steps": [
@@ -9142,25 +9142,25 @@
           "Овсянка",
           80,
           "г",
-          12
+          14.2
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Сухофрукты",
           80,
           "г",
-          70
+          82.6
         ],
         [
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ]
       ],
       "steps": [
@@ -9187,19 +9187,19 @@
           "Кофе",
           12,
           "г",
-          90
+          106.2
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Печенье",
           80,
           "г",
-          55
+          64.9
         ]
       ],
       "steps": [
@@ -9226,19 +9226,19 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -9265,25 +9265,25 @@
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -9310,25 +9310,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -9357,25 +9357,25 @@
           "Кефир",
           30,
           "мл",
-          12
+          14.2
         ],
         [
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -9404,25 +9404,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Авокадо",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ]
       ],
       "steps": [
@@ -9451,25 +9451,25 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Хлебцы",
           1,
           "шт",
-          7
+          8.3
         ]
       ],
       "steps": [
@@ -9496,19 +9496,19 @@
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ]
       ],
       "steps": [
@@ -9537,25 +9537,25 @@
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Сухофрукты",
           80,
           "г",
-          70
+          82.6
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Какао",
           12,
           "г",
-          60
+          70.8
         ]
       ],
       "steps": [
@@ -9582,25 +9582,25 @@
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Редис",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -9627,25 +9627,25 @@
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Корица",
           12,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -9674,25 +9674,25 @@
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Гранола",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -9719,31 +9719,31 @@
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -9775,37 +9775,37 @@
           "Шоколад",
           80,
           "г",
-          120
+          141.6
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ],
         [
           "Какао",
           12,
           "г",
-          60
+          70.8
         ]
       ],
       "steps": [
@@ -9837,25 +9837,25 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -9887,37 +9887,37 @@
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Перец болгарский",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Сыр фета",
           80,
           "г",
-          100
+          118
         ],
         [
           "Оливки",
           12,
           "г",
-          50
+          59
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -9944,25 +9944,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Сыр творожный",
           80,
           "г",
-          45
+          53.1
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -9991,25 +9991,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Ветчина",
           80,
           "г",
-          70
+          82.6
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ]
       ],
       "steps": [
@@ -10036,31 +10036,31 @@
           "Овсянка",
           80,
           "г",
-          12
+          14.2
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Корица",
           12,
           "г",
-          40
+          47.2
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -10089,25 +10089,25 @@
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Сухофрукты",
           80,
           "г",
-          70
+          82.6
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -10134,25 +10134,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -10182,31 +10182,31 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Перец болгарский",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ]
       ],
       "steps": [
@@ -10235,25 +10235,25 @@
           "Гречка",
           80,
           "г",
-          15
+          16
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -10282,31 +10282,31 @@
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Сухофрукты",
           80,
           "г",
-          70
+          82.6
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -10335,31 +10335,31 @@
           "Перловка",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -10388,31 +10388,31 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ]
       ],
       "steps": [
@@ -10441,31 +10441,31 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Ягоды",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -10494,31 +10494,31 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Авокадо",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -10548,31 +10548,31 @@
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Разрыхлитель",
           12,
           "г",
-          30
+          35.4
         ]
       ],
       "steps": [
@@ -10601,25 +10601,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Сыр творожный",
           80,
           "г",
-          45
+          53.1
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -10648,25 +10648,25 @@
           "Кукуруза консервированная",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -10695,31 +10695,31 @@
           "Овсянка",
           80,
           "г",
-          12
+          14.2
         ],
         [
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Корица",
           12,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -10748,25 +10748,25 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -10795,25 +10795,25 @@
           "Гранола",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -10840,25 +10840,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Ветчина",
           80,
           "г",
-          70
+          82.6
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ]
       ],
       "steps": [
@@ -10888,31 +10888,31 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Шпинат",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -10941,25 +10941,25 @@
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Корица",
           12,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -10988,25 +10988,25 @@
           "Кофе",
           12,
           "г",
-          90
+          106.2
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Печенье",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -11035,37 +11035,37 @@
           "Рыба",
           80,
           "г",
-          90
+          98
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -11094,31 +11094,31 @@
           "Грибы",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -11148,37 +11148,37 @@
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -11208,43 +11208,43 @@
           "Креветки",
           80,
           "г",
-          150
+          177
         ],
         [
           "Грибы",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -11273,43 +11273,43 @@
           "Рыба",
           80,
           "г",
-          90
+          98
         ],
         [
           "Огурцы солёные",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Томаты в собственном соку",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Оливки",
           12,
           "г",
-          50
+          59
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ]
       ],
       "steps": [
@@ -11341,37 +11341,37 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Огурцы солёные",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Перловка",
           80,
           "г",
-          14
+          16.5
         ]
       ],
       "steps": [
@@ -11403,31 +11403,31 @@
           "Чечевица",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Бекон",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ]
       ],
       "steps": [
@@ -11456,31 +11456,31 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Перловка",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -11509,43 +11509,43 @@
           "Свёкла",
           80,
           "г",
-          8
+          9.4
         ],
         [
           "Капуста",
           80,
           "г",
-          9
+          10.6
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -11577,37 +11577,37 @@
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -11636,37 +11636,37 @@
           "Индейка",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -11695,31 +11695,31 @@
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -11748,37 +11748,37 @@
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Кабачки",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ]
       ],
       "steps": [
@@ -11807,31 +11807,31 @@
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Горошек зелёный",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ]
       ],
       "steps": [
@@ -11860,37 +11860,37 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Салат листовой",
           80,
           "г",
-          50
+          59
         ],
         [
           "Сыр фета",
           80,
           "г",
-          100
+          118
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -11919,37 +11919,37 @@
           "Креветки",
           80,
           "г",
-          150
+          177
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Салат листовой",
           80,
           "г",
-          50
+          59
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -11978,31 +11978,31 @@
           "Тыква",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -12031,31 +12031,31 @@
           "Макароны",
           80,
           "г",
-          14
+          15
         ],
         [
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -12085,31 +12085,31 @@
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Говядина",
           80,
           "г",
-          85
+          95
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Паста томатная",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -12138,31 +12138,31 @@
           "Перловка",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Грибы",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -12191,25 +12191,25 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -12238,31 +12238,31 @@
           "Индейка",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Кабачки",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ]
       ],
       "steps": [
@@ -12291,31 +12291,31 @@
           "Индейка",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ]
       ],
       "steps": [
@@ -12344,31 +12344,31 @@
           "Рыба",
           80,
           "г",
-          90
+          98
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [
@@ -12397,37 +12397,37 @@
           "Лосось",
           80,
           "г",
-          150
+          165
         ],
         [
           "Салат листовой",
           80,
           "г",
-          50
+          59
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Лимон",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -12456,31 +12456,31 @@
           "Индейка",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -12509,31 +12509,31 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Сливки",
           30,
           "мл",
-          25
+          30
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -12562,31 +12562,31 @@
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Картофель",
           80,
           "г",
-          10
+          11.8
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -12615,31 +12615,31 @@
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ]
       ],
       "steps": [
@@ -12669,31 +12669,31 @@
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ]
       ],
       "steps": [
@@ -12723,31 +12723,31 @@
           "Гречка",
           80,
           "г",
-          15
+          16
         ],
         [
           "Грибы",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ]
       ],
       "steps": [
@@ -12777,37 +12777,37 @@
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Гречка",
           80,
           "г",
-          15
+          16
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -12836,37 +12836,37 @@
           "Тунец консервированный",
           80,
           "г",
-          100
+          118
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -12893,31 +12893,31 @@
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Капуста",
           80,
           "г",
-          9
+          10.6
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -12946,25 +12946,25 @@
           "Гречка",
           80,
           "г",
-          15
+          16
         ],
         [
           "Грибы",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -12993,31 +12993,31 @@
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Куриное филе",
           80,
           "г",
-          42
+          48
         ],
         [
           "Морковь",
           80,
           "г",
-          7
+          8.3
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ]
       ],
       "steps": [
@@ -13046,31 +13046,31 @@
           "Куриные крылья",
           80,
           "г",
-          35
+          41.3
         ],
         [
           "Соевый соус",
           30,
           "мл",
-          30
+          35.4
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -13099,31 +13099,31 @@
           "Свинина",
           80,
           "г",
-          55
+          58
         ],
         [
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Лук",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Специи",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -13152,31 +13152,31 @@
           "Кабачки",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Фарш",
           80,
           "г",
-          55
+          62
         ],
         [
           "Рис",
           80,
           "г",
-          14
+          15
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ]
       ],
       "steps": [
@@ -13206,31 +13206,31 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Кабачки",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -13259,19 +13259,19 @@
           "Яблоки",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ]
       ],
       "steps": [
@@ -13298,19 +13298,19 @@
           "Груша",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ]
       ],
       "steps": [
@@ -13337,19 +13337,19 @@
           "Виноград",
           80,
           "г",
-          30
+          35.4
         ],
         [
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Корица",
           12,
           "г",
-          40
+          47.2
         ]
       ],
       "steps": [
@@ -13376,19 +13376,19 @@
           "Апельсин",
           80,
           "г",
-          15
+          17.7
         ],
         [
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -13417,25 +13417,25 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -13462,25 +13462,25 @@
           "Сыр творожный",
           80,
           "г",
-          45
+          53.1
         ],
         [
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -13507,19 +13507,19 @@
           "Оливки",
           12,
           "г",
-          50
+          59
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -13546,25 +13546,25 @@
           "Хлеб",
           1,
           "шт",
-          8
+          9.4
         ],
         [
           "Ветчина",
           80,
           "г",
-          70
+          82.6
         ],
         [
           "Сыр творожный",
           80,
           "г",
-          45
+          53.1
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ]
       ],
       "steps": [
@@ -13591,25 +13591,25 @@
           "Лаваш",
           1,
           "шт",
-          15
+          17.7
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ]
       ],
       "steps": [
@@ -13636,19 +13636,19 @@
           "Кукуруза консервированная",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Масло сливочное",
           12,
           "г",
-          110
+          125
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -13677,19 +13677,19 @@
           "Горошек консервированный",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Сыр твёрдый",
           80,
           "г",
-          90
+          95
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ]
       ],
       "steps": [
@@ -13716,25 +13716,25 @@
           "Нут",
           80,
           "г",
-          20
+          23.6
         ],
         [
           "Чеснок",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -13763,31 +13763,31 @@
           "Чечевица",
           80,
           "г",
-          18
+          21.2
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Помидоры",
           80,
           "г",
-          35
+          38
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Масло растительное",
           30,
           "мл",
-          16
+          18.9
         ]
       ],
       "steps": [
@@ -13814,19 +13814,19 @@
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ],
         [
           "Какао",
           12,
           "г",
-          60
+          70.8
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -13853,25 +13853,25 @@
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Какао",
           12,
           "г",
-          60
+          70.8
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ],
         [
           "Орехи",
           80,
           "г",
-          90
+          106.2
         ]
       ],
       "steps": [
@@ -13898,19 +13898,19 @@
           "Печенье",
           80,
           "г",
-          55
+          64.9
         ],
         [
           "Какао",
           12,
           "г",
-          60
+          70.8
         ],
         [
           "Молоко",
           30,
           "мл",
-          10
+          11
         ]
       ],
       "steps": [
@@ -13939,25 +13939,25 @@
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Корица",
           12,
           "г",
-          40
+          47.2
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -13984,25 +13984,25 @@
           "Шпинат",
           80,
           "г",
-          60
+          70.8
         ],
         [
           "Бананы",
           80,
           "г",
-          14
+          16.5
         ],
         [
           "Йогурт",
           80,
           "г",
-          25
+          29.5
         ],
         [
           "Мёд",
           12,
           "г",
-          70
+          82.6
         ]
       ],
       "steps": [
@@ -14031,31 +14031,31 @@
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Огурцы",
           80,
           "г",
-          25
+          30
         ],
         [
           "Майонез",
           12,
           "г",
-          25
+          29.5
         ],
         [
           "Зелень",
           80,
           "г",
-          40
+          47.2
         ],
         [
           "Соль",
           12,
           "г",
-          2
+          2.4
         ]
       ],
       "steps": [
@@ -14084,31 +14084,31 @@
           "Творог",
           80,
           "г",
-          45
+          50
         ],
         [
           "Яйца",
           2,
           "шт",
-          13
+          14
         ],
         [
           "Мука",
           80,
           "г",
-          6
+          7.1
         ],
         [
           "Сметана",
           80,
           "г",
-          25
+          32
         ],
         [
           "Сахар",
           12,
           "г",
-          10
+          11.8
         ]
       ],
       "steps": [

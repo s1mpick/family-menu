@@ -7,10 +7,12 @@ on:
 
 permissions:
   contents: write
+  models: read
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -25,6 +27,8 @@ jobs:
         run: npm ci
 
       - name: Update prices and rebuild app-data.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node server/priceParser.js
 
       - name: Commit and push if prices changed
